@@ -1,5 +1,10 @@
 Inspeqtor is a next generation system and process monitoring daemon, designed as a replacement/alternative to monit.
 
+
+Design
+
+**Inspeqtor** runs as a system service and monitors arbitrary processes and system metrics running on a single host.
+
 Types
  - System (loadavg, CPU, swap)
  - Application
@@ -23,4 +28,4 @@ Notifications
 New features:
 Deploy mode
 
-Signal a deploy, inspeqtor will ignore all PID changes and existence checks during the deploy period.
+Signal an app deploy, inspeqtor will ignore all PID changes and existence checks during the deploy period.
