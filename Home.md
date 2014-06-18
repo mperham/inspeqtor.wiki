@@ -9,11 +9,11 @@ Types
  - System (loadavg, CPU, swap)
  - Application
    - Deploy
-     - timeout
-     - services affected
+     - Timeout
+     - Services affected
  - Services
    - Type: upstart, systemd, init.d
-   - Inspeqtor does **not** execute arbitrary cmds, must be a supported type of service
+   - Inspeqtor does **not** execute arbitrary cmds, only (re)starts supported types of service
 
 Checks
  - existence
