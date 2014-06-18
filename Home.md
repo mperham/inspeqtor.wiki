@@ -9,7 +9,7 @@ Types
  - System (loadavg, CPU, swap)
  - Application
    - Deploy
-     - Time window
+     - timeout
      - services affected
  - Services
    - Type: upstart, systemd, init.d
@@ -25,7 +25,7 @@ Notifications
  - Webhook
 
 
-New features:
 Deploy mode
-
-Signal an app deploy, inspeqtor will ignore all PID changes and existence checks during the deploy period.
+ - Signal an app deploy start
+ - Inspeqtor will ignore all PID changes and existence checks during the deploy period
+ - Signal an app deploy end or timeout
