@@ -14,4 +14,4 @@ Metrics are collected every cycle, per-host always and per-process as needed.
 
 The cycle works like so:
 
-1. Collect host-level metrics and any specific metrics for monitored processes.  We do not collect per-process metrics unless there is a rule requiring that metric.
+1. Collect host-level metrics and any specific metrics for monitored processes.  Per-process metrics are not collected unless there is a rule requiring that metric.
