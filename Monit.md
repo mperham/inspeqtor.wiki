@@ -1,7 +1,7 @@
 To be blunt, Inspeqtor was written to replace Monit.  I've used Monit for the last 5 years and it's the only thing that does what I want:
 
 * Monitor key processes for existence, memory and CPU usage.
-* Monitor host system swap and disk usage
+* Monitor host system CPU, swap and disk usage
 
 But it has several key problems IMO:
 
