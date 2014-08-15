@@ -11,8 +11,8 @@ But its problems are legion:
 
 Things Inspeqtor will never do:
 
-* **Verify files or checksums** - you want an IDS or run on a read-only filesystem
-* **Start/Stop/Restart processes** - if you want Inspeqtor to monitor it, it's important enough to integrate into your init system
+* **Verify files or checksums** - you want an IDS or run on a read-only filesystem.  Inspeqtor is not a security solution.
+* **Start/Stop/Restart processes directly** - if you want Inspeqtor to monitor it, it's important enough to integrate into your init system.  Inspeqtor will use your init system to control the process.
 * **Connection testing** - you should verify your network from outside the network with Pingdom, et al.
 
 In short, Inspeqtor will not try to be the end-all monitoring solution.  Monitoring is like an onion: you will need many layers to monitor properly.
