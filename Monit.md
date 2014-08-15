@@ -15,4 +15,4 @@ Things Inspeqtor will never do:
 * **Start/Stop/Restart processes directly** - if you want Inspeqtor to monitor it, it's important enough to integrate into your init system.  Inspeqtor will use your init system to control the process.
 * **Connection testing** - you should verify your network resources from outside the network with Pingdom, et al.
 
-In short, Inspeqtor does not try to be a poor man's complete monitoring solution.  Good, reliable monitoring is like an onion: you want to use many tools in layers to monitor properly.
+In short, Inspeqtor does not try to be a poor man's complete monitoring solution.  Good, reliable monitoring is like an onion: you want to use many tools in layers to monitor properly.  Inspeqtor is one of those tools.
