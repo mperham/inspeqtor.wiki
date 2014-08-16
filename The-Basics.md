@@ -5,6 +5,7 @@ To start or stop Inspeqtor:
 ```
 sv start inspeqtor
 sv stop inspeqtor
+sv restart inspeqtor
 ```
 
 ## Global Configuration
