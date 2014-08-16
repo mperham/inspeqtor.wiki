@@ -48,7 +48,7 @@ Host can check the following metrics:
  - load(1) - the 1 minute load average
  - load(5) - the 5 minute load average
  - load(15) - the 15 minute load average
- - disk(<mountpoint>) - the percent usage of the mounted disk
+ - disk(&lt;mountpoint&gt;) - the percent usage of the mounted disk
 
 
 ```
