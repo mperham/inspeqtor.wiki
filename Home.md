@@ -2,6 +2,6 @@ Inspeqtor is a next generation system and process monitoring daemon, designed as
 
 Read more about various topics:
 
-* [[Design]]
+* [[Architecture]]
 * Why not [[Monit]]?
 * [[Deployments]]
