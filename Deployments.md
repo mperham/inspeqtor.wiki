@@ -14,6 +14,6 @@ To tell Inspeqtor a deploy is finished:
 echo finish deploy | nc -U /var/run/inspeqtor.sock
 ```
 
-Fun fact: Inspeqtor only looks at the first character of the input so `s` and `f` are the start and finish deploy commands.  The longer input just makes it easier to comprehend.
-
 By default, the deploy silence will time out after 5 minutes if you don't send the finish command.  You can adjust this timeout length with `set deploy_length <seconds>` in inspeqtor.conf.
+
+Fun fact: Inspeqtor only looks at the first character of the input so `s` and `f` are the start and finish deploy commands.  The longer input just makes it easier to comprehend.
