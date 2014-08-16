@@ -16,7 +16,7 @@ Edit `/etc/inspeqtor/inspeqtor.conf` to define notification settings (i.e. where
 
 ## Inq Configuration
 
-Each thing you want to monitor should have a *.inq file in `/etc/inspeqtor/conf.d`.  By convention, the host machine's rules goes in `system.inq`.  Each service you wish to monitor should have its own .inq file.
+Each thing you want to monitor should have a *.inq file in `/etc/inspeqtor/conf.d`.  By convention, the host machine's configuration goes in `system.inq`.  Each service you wish to monitor should have its own .inq file.
 
 A note about CPU metrics: all CPU metrics are in percentage of a single core.  If you have an eight core machine (quite normal these days), it's possible to have 800% CPU usage.
 
