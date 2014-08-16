@@ -4,7 +4,7 @@ Inspeqtor is opinionated software, making specific trade-offs in the belief that
 
 Every Unix system comes with an init system designed to start and supervise system daemons like mysql, memcached, postfix, etc.  **Inspeqtor does not know how to start/stop/restart processes** but it knows the most popular handful of init systems - it defers process control to any detected init system.  Your operating system's init system is the most reliable way to ensure a daemon is running: learn it and use it.  I highly recommend [runit](http://www.mikeperham.com/2014/07/07/use-runit/) and [upstart](http://upstart.ubuntu.com/cookbook/).  systemd is gaining in popularity but suffers from feature bloat IMO.
 
-Please don't use /etc/init.d: it's a relic from 20 years ago and needlessly complicated.  There are better, smarter and **easier** init systems.
+**Please don't use /etc/init.d**: it's a relic from 20 years ago and needlessly complicated.  There are better, smarter and **easier** init systems.
 
 # No Dependencies
 
