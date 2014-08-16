@@ -8,6 +8,8 @@ sv stop inspeqtor
 sv restart inspeqtor
 ```
 
+Inspeqtor's process control scripts are found in `/etc/sv/inspeqtor`.
+
 ## Global Configuration
 
 Edit `/etc/inspeqtor/inspeqtor.conf` to define notification settings (i.e. where to email alerts) and a few key global settings.
