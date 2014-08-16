@@ -1,4 +1,4 @@
-Inspeqtor is opinionated software, making specific trade-offs in the belief that they will lead you to build more reliable server-side applications.
+Inspeqtor is opinionated software, making specific design trade-offs in the belief that they will lead you to build more reliable server-side applications.
 
 # Use your Init
 
