@@ -1,0 +1,18 @@
+Inspeqtor Pro has the ability to send alerts to other channels besides email.
+
+# Slack
+
+1. Create a new `Incoming Webhook` integration on your Integrations page: `https://<team>.slack.com/services/new`
+2. Add an entry to your `/etc/inspeqtor/inspeqtor.conf` for the integration:
+
+```
+send alerts to slack_room
+  via slack with team <team>, token <yourtoken>
+```
+
+Or even make all alerts go to Slack by default:
+
+```
+send alerts
+  via slack with team <team>, token <yourtoken>
+```
