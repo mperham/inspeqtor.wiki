@@ -6,3 +6,4 @@ Read more about various topics:
 * [[Design]]
 * Why not [[Monit]]?
 * [[Deployments]]
+* [[Commands]]
