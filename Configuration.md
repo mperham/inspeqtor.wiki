@@ -44,3 +44,27 @@ set deploy_length 300
 set cycle_time 15
 set log_level info
 ```
+
+# Inq
+
+An .inq file in `/etc/inspeqtor/conf.d/$NAME.inq` corresponds to a service you want to monitor and the set of rules to be verified during each cycle.  The generic format:
+
+```
+check service $NAME [with owner $TEAMNAME]
+  if $METRIC $OP $THRESHOLD [for $COUNT cycles] then $ACTIONS
+```
+
+Here's an example:
+
+```
+check service memcached with owner ops
+  if memory(rss) > 1200m for 4 cycles then alert, restart
+
+
+* NAME must be the exact name of the service as controlled by your init system.
+* TEAMNAME is optional, use it to route all alerts for this service to a non-default route.
+* METRIC will be one of the metrics listed on the [[Metrics]] page.
+* OP is typically > or <
+* THRESHOLD is a raw number, percent or suffixed with k, m, g, t, or p
+* COUNT means the rule won't trigger actions unless it fails multiple cycles in a row
+* ACTIONS tell Inspeqtor what to do once the rule fails.
