@@ -17,3 +17,4 @@ Features
 
 * [[Pro Notifications]]
 * [[Pro Initd]]
+* [[Pro Support]]
