@@ -22,4 +22,4 @@ check service website with pidfile /opt/website/shared/tmp/pids/unicorn.pid
 
 ## Caveats
 
-If you want Inspeqtor Pro to be able to restart your service, the init.d script must handle the restart verb.
+If you want Inspeqtor Pro to be able to restart your service, the init.d script must handle the restart verb, i.e. `/etc/init.d/<service> restart`.
