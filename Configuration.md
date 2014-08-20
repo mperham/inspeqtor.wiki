@@ -12,7 +12,7 @@ When you want Inspeqtor to alert someone, you've got to tell it how.  An alert r
 send alerts [to $TEAMNAME] via $CHANNEL with $KEY $VALUE, $KEY $VALUE
 ```
 
-If you don't include `to $ROUTE_NAME`, it becomes the default alert route.  Inspeqtor supports two channels: email and gmail.  `gmail` is just an alias for email which automatically fills in Google's SMTP setup for you.
+If you don't include `to $TEAMNAME`, it becomes the default alert route.  Inspeqtor supports two channels: email and gmail.  `gmail` is just an alias for email which automatically fills in Google's SMTP setup for you.
 
 NB: Values are somewhat limited in the characters they can contain.  No whitespace, quotes, etc so an [XKCD-style password](https://xkcd.com/936/) won't work.  Sorry about that, improvements to the global grammar file in `conf/global/format.bnf` are welcomed.
 
