@@ -74,7 +74,7 @@ check service memcached with owner ops
 
 ## Host
 
-Inspeqtor reserves `/etc/inspeqtor/conf.d/system.inq` for host-specific rules.  The syntax is almost identical as with services:
+Inspeqtor reserves `/etc/inspeqtor/conf.d/host.inq` for host-specific rules.  The syntax is almost identical as with services:
 
 ```
 check host [with owner $TEAMNAME]
