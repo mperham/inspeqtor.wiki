@@ -24,3 +24,7 @@ Or even make all alerts go to Slack by default:
 send alerts
   via slack with team <team>, token <yourtoken>
 ```
+
+# Want Another?
+
+Customers can request support for other services.  What services do you use to collaborate?  HipChat?  FlowDock?  Campfire?  IRC?  Another?
