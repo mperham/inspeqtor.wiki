@@ -15,3 +15,4 @@ Inspeqtor Pro is a commercial upgrade to Inspeqtor which has more features, supp
 Features
 
 * [[Pro Notifications]]
+* [[Pro Initd]]
