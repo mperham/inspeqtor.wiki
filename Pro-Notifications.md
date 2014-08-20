@@ -10,6 +10,12 @@ send alerts to slack_room
   via slack with team <team>, token <yourtoken>
 ```
 
+and then send specific alerts to it:
+
+```
+if memory(rss) > 100m then alert slack_room, restart
+```
+
 Or even make all alerts go to Slack by default:
 
 ```
