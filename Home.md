@@ -7,3 +7,11 @@ Read more about various topics:
 * Why not [[Monit]]?
 * [[Deployments]]
 * [[Commands]]
+
+## Inspeqtor Pro
+
+Inspeqtor Pro is a commercial upgrade to Inspeqtor which has more features, support and a non-GPL license.
+
+Features
+
+* [[Pro Notifications]]
