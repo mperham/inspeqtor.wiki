@@ -9,7 +9,7 @@ Configure Inspeqtor Pro to send some or all alerts to your team's [Slack](http:/
 
 ```
 send alerts to slack_room
-  via slack with team $TEAMNAME, token <yourtoken>
+  via slack with team $TEAMNAME, token $TOKEN
 ```
 
 and then send specific alerts to it:
@@ -22,7 +22,7 @@ Or even make all alerts go to Slack by default:
 
 ```
 send alerts
-  via slack with team <team>, token <yourtoken>
+  via slack with team $TEAMNAME, token $TOKEN
 ```
 
 # Want Another?
