@@ -1,0 +1,16 @@
+Inspeqtor is opinionated software and tries to guide you to build better, more reliable applications.  Because of this, Inspeqtor does not support the legacy /etc/init.d system as it is a creaky relic of the 1980s that should not be used anymore.  However I understand that many people have legacy systems still using init.d or haven't taken the time to learn the more modern alternatives.
+
+Inspeqtor Pro does support init.d services.  The only trickiness is mapping the service name to a PID.  For that, we need a PID file.
+
+## PID Files, easy
+
+If you have a service named `apache2` in /etc/init.d and it exposes a PID file in `/var/run/apache2.pid` or `/var/run/apache2/apache2.pid`, then Inspeqtor Pro will automatically find and monitor the process.
+
+## PID Files, slightly less easy
+
+If you have a service named `website` in /etc/init.d and it exposes a PID file in `/opt/website/shared/tmp/pids/unicorn.pid`, then you need to tell Inspeqtor Pro where to find the PID file:
+
+```
+check service website with pidfile /opt/website/shared/tmp/pids/unicorn.pid
+  if memory(rss) > 500m then alert
+```
