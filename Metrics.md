@@ -9,27 +9,21 @@ Metrics are named like `memory(rss)` where memory is the **family** and rss is t
 
 ### Host-wide
 
-* loadavg
-  * 1m
-  * 5m
-  * 15m
+* load(1)
+* load(5)
+* load(15)
 * swap
-* memory
-  * free
-* cpu
-  * user
-  * system
-  * steal
-  * iowait
-  * guest
+* cpu(user)
+* cpu(system)
+* cpu(steal)
+* cpu(iowait)
 
 ### Per-process
 
-* memory
-  * rss
-  * vsz
-* cpu
-  * system
-  * user
-  * cuser
-  * csystem
+* memory(rss)
+* cpu(user)
+* cpu(system)
+* cpu(total_user)
+* cpu(total_system)
+
+Have ideas for other metrics to track?  Open an issue with your use case.
