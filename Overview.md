@@ -8,6 +8,10 @@ Inspeqtor is designed for developers running business-critical services on a mac
 
 It does this by scanning important machine and process metrics every 15 seconds and comparing them to simple rules you define.
 
+## Installation
+
+
+
 ## Control
 
 To start or stop Inspeqtor:
