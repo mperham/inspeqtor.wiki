@@ -10,7 +10,23 @@ It does this by scanning important machine and process metrics every 15 seconds 
 
 ## Installation
 
+### Ubuntu / Debian
 
+Add Inspeqtor's .deb repository to your package source list:
+
+```
+echo "deb http://dl.bintray.com/contribsys/releases /" | sudo tee -a /etc/apt/sources.list
+sudo apt-get update
+sudo apt-get install inspeqtor
+```
+
+### CentOS / Fedora
+
+TODO
+
+## Edit Configuration
+
+Now update Inspeqtor's [[Configuration]] so it can monitor your services and send you alerts.
 
 ## Control
 
