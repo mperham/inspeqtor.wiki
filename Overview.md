@@ -17,7 +17,7 @@ Inspeqtor requires a 64-bit install of Linux 3.0+.
 Add Inspeqtor's .deb repository to your package source list:
 
 ```
-echo "deb http://dl.bintray.com/contribsys/releases /" | sudo tee -a /etc/apt/sources.list
+echo "deb http://dl.bintray.com/contribsys/releases-deb /" | sudo tee -a /etc/apt/sources.list
 sudo apt-get update
 sudo apt-get install inspeqtor
 ```
