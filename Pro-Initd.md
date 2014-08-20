@@ -19,3 +19,7 @@ If you have a service named `website` in /etc/init.d and it exposes a PID file i
 check service website with pidfile /opt/website/shared/tmp/pids/unicorn.pid
   if memory(rss) > 500m then alert
 ```
+
+## Caveats
+
+If you want Inspeqtor Pro to be able to restart your service, the init.d script must handle the restart verb.
