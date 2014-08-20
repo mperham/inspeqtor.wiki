@@ -6,6 +6,11 @@ Inspeqtor Pro does support init.d services.  The only trickiness is mapping the 
 
 If you have a service named `apache2` in /etc/init.d and it exposes a PID file in `/var/run/apache2.pid` or `/var/run/apache2/apache2.pid`, then Inspeqtor Pro will automatically find and monitor the process.
 
+```
+check service apache2
+  if memory(rss) > 500m then alert
+```
+
 ## PID Files, slightly less easy
 
 If you have a service named `website` in /etc/init.d and it exposes a PID file in `/opt/website/shared/tmp/pids/unicorn.pid`, then you need to tell Inspeqtor Pro where to find the PID file:
