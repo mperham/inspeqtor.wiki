@@ -4,6 +4,7 @@ Read more about various topics:
 
 * [[Overview]]
 * [[Design]]
+* [[Configuration]]
 * Why not [[Monit]]?
 * [[Deployments]]
 * [[Commands]]
