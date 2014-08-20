@@ -10,6 +10,8 @@ It does this by scanning important machine and process metrics every 15 seconds 
 
 ## Installation
 
+Inspeqtor requires a 64-bit install of Linux 3.0+.
+
 ### Ubuntu / Debian
 
 Add Inspeqtor's .deb repository to your package source list:
