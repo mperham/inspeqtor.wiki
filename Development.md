@@ -1,0 +1,20 @@
+Inspeqtor is written in Go 1.3.  The following commands should get you passing tests:
+
+```
+brew update
+brew install go
+export GOPATH=~
+git clone git://github.com/mperham/inspeqtor ~/src/inspeqtor
+cd ~/src/inspeqtor
+make
+ok  	inspeqtor	0.029s
+ok  	inspeqtor/conf/global	0.012s
+ok  	inspeqtor/conf/inq	0.009s
+ok  	inspeqtor/metrics	0.032s
+ok  	inspeqtor/services	0.048s
+ok  	inspeqtor/util	0.006s
+```
+
+## Dependencies
+
+I make every effort to avoid dependencies.  If you want to submit a pull request which would introduce a 3rd party dependency, I'd suggest you open an issue so we can discuss it first.
