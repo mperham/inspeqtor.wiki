@@ -1,4 +1,4 @@
-Inspeqtor Pro supports monitoring daemon-specific metrics.
+Inspeqtor supports monitoring standard process metrics: rss/vsz memory, user/system CPU, etc.  Inspeqtor Pro supports monitoring daemon-specific metrics.
 
 # Supported Daemons
 
