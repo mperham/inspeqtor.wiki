@@ -18,3 +18,4 @@ Features
 * [[Pro Channels]]
 * [[Pro Initd]]
 * [[Pro Support]]
+* [[Pro Daemon Specific Metrics]]
