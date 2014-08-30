@@ -2,10 +2,10 @@ Inspeqtor Pro supports monitoring daemon-specific metrics.
 
 # Supported Daemons
 
-- [redis](#redis)
+- memcached
 - mysql
 - postgresql
-- memcached
+- [redis](#redis)
 
 Customers are welcome to request additional daemon support.
 
