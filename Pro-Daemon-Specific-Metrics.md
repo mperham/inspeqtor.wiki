@@ -1,5 +1,14 @@
 Inspeqtor Pro supports monitoring daemon-specific metrics.
 
+# Supported Daemons
+
+- redis
+- mysql
+- postgresql
+- memcached
+
+Customers are welcome to request additional daemon support.
+
 # Redis
 
 There are a handful of really important metrics to monitor when running your own Redis instance.  Inspeqtor Pro can monitor any metric output by `redis-cli info`; a few I suggest you consider:
