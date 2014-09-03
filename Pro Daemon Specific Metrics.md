@@ -46,7 +46,7 @@ check service percona-server [with hostname localhost, port 3306, username root,
 
 ## Replication
 
-Inspeqtor Pro's mysql support has special support to monitor replication, a common case you'll absolutely want to verify.  The `Seconds_Behind_Master` metric is available to monitor if the mysql instance is a slave.  If replication is not running mysql will return NULL for Seconds_Behind_Master; in this case, Inspeqtor Pro will return the special constant 999999, ensuring the rule will trigger if replication stops for some reason. 
+Inspeqtor Pro's mysql support includes the ability to monitor replication.  The `Seconds_Behind_Master` metric is available to monitor if the mysql instance is a slave.  If replication is not running mysql will return NULL for Seconds_Behind_Master; in this case, Inspeqtor Pro will return the special constant 999999, ensuring the rule will trigger if replication stops for some reason. 
 
 # Redis
 
@@ -59,8 +59,6 @@ Inspeqtor Pro can monitor any metric output by `redis-cli info`; a few I suggest
 - used_memory_rss - the size of your Redis dataset in memory, it's important to know your average dataset size and monitor it to ensure you know when it inflates greatly, e.g. enqueuing 100,000 Sidekiq jobs.
 
 Determining the threshold for each metric is up to you, there's no "right" value for everyone.
-
-You activate the Redis support by monitoring a metric in the `redis` metric family.  Note the use of the `with` parameters so Inspeqtor Pro knows how to call `redis-cli` with the proper connection parameters.  The `with` parameters are optional: by default, Inspeqtor Pro will connect to localhost:6379 with no password.
 
 ```
 check service redis-6379 [with hostname localhost, password <none>, port 6379, socket <none>]
