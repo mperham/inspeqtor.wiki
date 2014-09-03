@@ -8,7 +8,7 @@ Inspeqtor supports monitoring standard process metrics: rss/vsz memory, user/sys
 
 Customers are welcome to request support for additional daemons.  In general my policy is to only support gathering "global" or general runtime metrics for a daemon, not context-specific metrics.
 
-You activate daemon-specific support by monitoring a daemon-specific metric in a rule for the given process.  Use `with` parameters so Inspeqtor Pro knows how to connect to the daemon correctly, see the examples below.  Note that metrics are case-sensitive and Inspeqtor Pro does not change the metric name in any way from how the daemon outputs it.
+You activate daemon-specific support by monitoring a daemon-specific metric in a rule for the given process.  Use `with` parameters so Inspeqtor Pro knows how to connect to the daemon correctly; the examples below show the available parameters and their default values.  Note that metrics are case-sensitive and Inspeqtor Pro does not change the metric name in any way from how the daemon outputs it.
 
 # memcached
 
@@ -30,14 +30,14 @@ check service memcached [with hostname localhost, port 11211]
 
 Inspeqtor Pro can monitor any metric output by mysql's `show status` command; a few I suggest you consider:
 
-- Connections - the number of connection attempts to the server
-- Queries - the number of statements executed by the server
+- Max_used_connections - The max number of connections that have been in use simultaneously since the server started.
+- Open_files - the number of files mysql has open currently
 - Slow_queries - the number of slow queries executed by the server
 
 Determining the threshold for each metric is up to you, there's no "right" value for everyone.
 
 ```
-check service mysql [with hostname localhost, port 3306, username root, password <none>, socket /tmp/mysql.sock]
+check service percona-server [with hostname localhost, port 3306, username root, password <none>, socket /tmp/mysql.sock]
   if memory(rss) > 1g then alert
   if mysql(Queries) > 200 then alert
 ```
@@ -57,7 +57,7 @@ Determining the threshold for each metric is up to you, there's no "right" value
 You activate the Redis support by monitoring a metric in the `redis` metric family.  Note the use of the `with` parameters so Inspeqtor Pro knows how to call `redis-cli` with the proper connection parameters.  The `with` parameters are optional: by default, Inspeqtor Pro will connect to localhost:6379 with no password.
 
 ```
-check service redis-6379 [with hostname localhost, password abc123, port 6379, socket /var/run/redis-6379.sock]
+check service redis-6379 [with hostname localhost, password <none>, port 6379, socket <none>]
   if memory(rss) > 1g then alert
   if redis(instantaneous_ops_per_sec) > 1000 then alert
 ```
