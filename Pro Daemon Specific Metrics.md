@@ -33,6 +33,7 @@ Inspeqtor Pro can monitor any metric output by mysql's `show status` command; a 
 - Max_used_connections - The max number of connections that have been in use simultaneously since the server started.
 - Open_files - the number of files mysql has open currently
 - Slow_queries - the number of slow queries executed by the server
+- Seconds_Behind_Master - the number of seconds the replication slave is behind the master
 
 Determining the threshold for each metric is up to you, there's no "right" value for everyone.
 
@@ -40,7 +41,12 @@ Determining the threshold for each metric is up to you, there's no "right" value
 check service percona-server [with hostname localhost, port 3306, username root, password <none>, socket /tmp/mysql.sock]
   if memory(rss) > 1g then alert
   if mysql(Queries) > 200 then alert
+  if mysql(Seconds_Behind_Master) > 30 then alert
 ```
+
+## Replication
+
+Inspeqtor Pro's mysql support has special support to monitor replication, a common case you'll absolutely want to verify.  The `Seconds_Behind_Master` metric is available to monitor if the mysql instance is a slave.  If replication is not running mysql will return NULL for Seconds_Behind_Master; in this case, Inspeqtor Pro will return 999999, ensuring the rule will trigger if replication stops for some reason. 
 
 # Redis
 
