@@ -46,7 +46,7 @@ check service percona-server [with hostname localhost, port 3306, username root,
 
 ## Replication
 
-Inspeqtor Pro's mysql support has special support to monitor replication, a common case you'll absolutely want to verify.  The `Seconds_Behind_Master` metric is available to monitor if the mysql instance is a slave.  If replication is not running mysql will return NULL for Seconds_Behind_Master; in this case, Inspeqtor Pro will return 999999, ensuring the rule will trigger if replication stops for some reason. 
+Inspeqtor Pro's mysql support has special support to monitor replication, a common case you'll absolutely want to verify.  The `Seconds_Behind_Master` metric is available to monitor if the mysql instance is a slave.  If replication is not running mysql will return NULL for Seconds_Behind_Master; in this case, Inspeqtor Pro will return the special constant 999999, ensuring the rule will trigger if replication stops for some reason. 
 
 # Redis
 
