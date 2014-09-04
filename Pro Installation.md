@@ -14,3 +14,7 @@ Follow the directions below for your platform to install Inspeqtor Pro.
 4. Restart Inspeqtor:
 
   `sudo sv restart inspeqtor`
+
+# Redhat / Fedora / CentOS
+
+Coming as soon as someone helps me with RPM creation.  If you know RPMs well, take a look at the Inspeqtor `build_rpm` Makefile target and improve it!
