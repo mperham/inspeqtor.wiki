@@ -6,7 +6,7 @@ Follow the directions below for your platform to install Inspeqtor Pro.
 
 1. Add the Contributed Systems repository with URL provided in your email:
 
-  `sudo apt-add-repository 'deb <URL> non-free'`
+  `sudo apt-add-repository 'deb <URL> all non-free'`
 2. Install the package:
 
   `sudo apt-get install inspeqtor-pro`
