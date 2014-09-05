@@ -83,8 +83,10 @@ Inspeqtor Pro can monitor the output of nginx's [http_stub_status module](http:/
 (Please note the inconsistent casing in the metric names when writing your rules)  Determining the threshold for each rule is up to you, there's no "right" value for everyone.
 
 ```
-check service nginx [with hostname localhost, port 80, endpoint /status]
+check service nginx [with hostname localhost, port 8080, endpoint status]
   if memory(rss) > 1g then alert
   if nginx(Active_connections) > 500 then alert
   if nginx(requests) > 1000 then alert
 ```
+
+Note this configuration says the status page can be found at `http://localhost:8080/status`.
