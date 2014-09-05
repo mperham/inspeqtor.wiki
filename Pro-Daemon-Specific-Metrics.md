@@ -5,6 +5,7 @@ Inspeqtor supports monitoring standard process metrics: rss/vsz memory, user/sys
 - [memcached](#memcached)
 - [mysql](#mysql)
 - [redis](#redis)
+- [nginx](#nginx)
 
 Customers are welcome to request support for additional daemons.  My policy is not to expose every single metrics possible but to pick the most relevant, useful **global** metrics someone might want to monitor.  Inspeqtor Pro will not monitor context-specific metrics.  If you want to monitor something context-specific in your daemon, that's a sign you should be using a more specific tool suited to monitoring that daemon (for example, the Percona Toolkit contains a large number of useful tools for monitoring MySQL).
 
@@ -66,3 +67,24 @@ check service redis-6379 [with hostname localhost, password <none>, port 6379, s
   if redis(instantaneous_ops_per_sec) > 1000 then alert
 ```
 
+# Nginx
+
+Inspeqtor Pro can monitor the output of nginx's [http_stub_status module](http://nginx.org/en/docs/http/ngx_http_stub_status_module.html).  Example metrics:
+
+- Active_connections - current number of active client connections including Waiting connections.
+- accepts - total number of accepted client connections.
+- handled - total number of handled connections. Generally, the parameter value is the same as accepts
+  unless some resource limits have been reached (for example, the worker_connections limit).
+- requests - total number of client requests.
+- Reading - current number of connections where nginx is reading the request header.
+- Writing - current number of connections where nginx is writing the response back to the client.
+- Waiting - current number of idle client connections waiting for a request.
+
+(Please note the inconsistent casing in the metric names when writing your rules)  Determining the threshold for each rule is up to you, there's no "right" value for everyone.
+
+```
+check service nginx [with hostname localhost, port 80]
+  if memory(rss) > 1g then alert
+  if nginx(Active_connections) > 500 then alert
+  if nginx(requests) > 1000 then alert
+```
