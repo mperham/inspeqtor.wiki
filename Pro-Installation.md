@@ -18,3 +18,7 @@ Follow the directions below for your platform to install Inspeqtor Pro.
 # Redhat / Fedora / CentOS
 
 Coming as soon as someone helps me with RPM creation.  If you know RPMs well, take a look at the Inspeqtor `build_rpm` Makefile target and improve it!
+
+# Phone Home
+
+Inspeqtor Pro "phones home" once per day to give me a rough idea of host count in use.  If you don't want this behavior, you'll need to purchase the site license option.  Machines running on a site license do not phone home.
