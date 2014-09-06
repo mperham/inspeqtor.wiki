@@ -30,7 +30,7 @@ send alerts to ops
 
 ```
 send alerts to accounting 
-  via email with username bubba, password foobarBaz, hostname smtp.example.com, email accounting@example.com
+  via email with username bubba, password "correct horse battery staple", hostname smtp.example.com, email accounting@example.com
 ```
 
 Your SMTP server must accept TLS connections on port 587.
