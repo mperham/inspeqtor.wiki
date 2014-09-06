@@ -3,7 +3,7 @@ To be blunt, Inspeqtor was written to replace Monit.  I've used Monit for the la
 * Monitor key processes for existence, memory and CPU usage.
 * Monitor host system CPU, swap and disk usage
 
-But it has several key problems IMO:
+But it has several key problems:
 
 * Does not understand the concept of a "deploy" where things are changing so it sends a crap ton of email for normal changes, leading to alert fatigue
 * Running several operations in a row can arbitrarily fail: `monit: action failed -- Other action already in progress -- please try again later`
