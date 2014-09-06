@@ -35,4 +35,4 @@ check host [with owner $TEAMNAME]
 Two differences versus services:
 
 * The metrics available to check are different (it makes sense to check swap usage, it does not make sense to check memory usage)
-* Inspeqtor cannot restart the host if a rule fails.  The only action available is `alert [TEAM]`
+* Inspeqtor cannot restart the host if a rule fails.  The only action available is `alert [TEAMNAME]`
