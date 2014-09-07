@@ -28,7 +28,7 @@ TODO
 
 ## Edit Configuration
 
-Now update Inspeqtor's [[Configuration]] so it can monitor your services and send you alerts.
+Now update Inspeqtor's [/etc/inspeqtor/inspeqtor.conf](Global-Configuration) config file so it can monitor your services and send you alerts.
 
 ## Control
 
