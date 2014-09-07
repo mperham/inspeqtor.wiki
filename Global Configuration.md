@@ -50,3 +50,24 @@ set cycle_time 15
 # logging goes to /var/log/inspeqtor/current and is automatically rotated
 set log_level info
 ```
+
+## Logging
+
+Inspeqtor logs to `/var/log/inspeqtor/current`.  Log files are automatically rotated and gzip-compressed.  Unfortunately a quirk of runit means old log files are named oddly: `@timestamp.s`.
+
+You can use double quotes to complete the filename and zcat and zgrep to look through and search old logs.
+
+```
+mike@www:/var/log/inspeqtor$ ls -l
+total 4172
+-rwxr--r-- 1 root root 1036572 Aug 24 08:13 @4000000053f99ebf02e589fc.s
+-rwxr--r-- 1 root root 1263677 Sep  6 10:03 @40000000540adbf33ae5f314.s
+-rw-r--r-- 1 root root     266 Aug 19 16:48 config
+-rw-r--r-- 1 root root 1946271 Sep  7 21:18 current
+-rw------- 1 root root       0 Aug 14 22:14 lock
+-rw-r--r-- 1 root root       0 Sep  6 10:03 state
+mike@www:/var/log/inspeqtor$ zgrep triggered "@40000000540adbf33ae5f314.s" | head -2
+D 2014-08-24T08:13:56.052925Z 20185 inspeqtor[memory(rss)] still triggered. Current: 7061504, Threshold: 3145728
+D 2014-08-24T08:14:11.056953Z 20185 inspeqtor[memory(rss)] still triggered. Current: 7061504, Threshold: 3145728
+mike@www:/var/log/inspeqtor$ 
+```
