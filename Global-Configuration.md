@@ -71,3 +71,5 @@ D 2014-08-24T08:13:56.052925Z 20185 inspeqtor[memory(rss)] still triggered. Curr
 D 2014-08-24T08:14:11.056953Z 20185 inspeqtor[memory(rss)] still triggered. Current: 7061504, Threshold: 3145728
 mike@www:/var/log/inspeqtor$ 
 ```
+
+Next: [[INQ Configuration]]
