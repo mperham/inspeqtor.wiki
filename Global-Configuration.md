@@ -40,7 +40,13 @@ Your SMTP server must accept TLS connections on port 587.
 Use `set $KEY $VALUE` to twiddle various knobs that Inspeqtor exposes.
 
 ```
+# a deploy will timeout after this many seconds
 set deploy_length 300
+
+# the number of seconds between scans
 set cycle_time 15
+
+# controls the log verbosity
+# logging goes to /var/log/inspeqtor/current and is automatically rotated
 set log_level info
 ```
