@@ -1,4 +1,4 @@
-Inspeqtor has two configurations: global and inq.
+Inspeqtor has two configuration points: /etc/inspeqtor/inspeqtor.conf ("global") and /etc/inspeqtor/conf.d/*.inq ("inq").
 
 # Global
 
