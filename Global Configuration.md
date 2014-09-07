@@ -16,7 +16,7 @@ send alerts [to $TEAMNAME] via $CHANNEL with $KEY $VALUE, $KEY $VALUE
 * CHANNEL - Inspeqtor supports two channels: `email` and `gmail`.  `gmail` is just an alias for email which automatically fills in Google's SMTP setup for you.
 * KEY/VALUE - allow you to configure various elements of the channel
 
-NB: Values with double quotes or commas in them should be quoted: `with password "12jk1!\,@#2\"123"`
+NB: Values with double quotes or commas in them should be quoted: `with password "12jk1!,@#2\"123"`
 
 
 ### gmail
