@@ -2,11 +2,11 @@ Inspeqtor has two configuration points: /etc/inspeqtor/inspeqtor.conf ("global")
 
 # Global
 
-Global configuration resides in `/etc/inspeqtor/inspeqtor.conf`.  There is where you configure alert routes and other miscellaneous elements.
+Global configuration resides in `/etc/inspeqtor/inspeqtor.conf`.  There is where you tell Inspeqtor how to route alerts to you or other teams.
 
 ## Alert Routes
 
-When you want Inspeqtor to alert someone, you've got to tell it how.  An alert route tells Inspeqtor how to contact a team.  The generic syntax looks like this:
+An alert route tells Inspeqtor how to contact a team.  The generic syntax looks like this:
 
 ```
 send alerts [to $TEAMNAME] via $CHANNEL with $KEY $VALUE, $KEY $VALUE
@@ -16,7 +16,7 @@ send alerts [to $TEAMNAME] via $CHANNEL with $KEY $VALUE, $KEY $VALUE
 * CHANNEL - Inspeqtor supports two channels: `email` and `gmail`.  `gmail` is just an alias for email which automatically fills in Google's SMTP setup for you.
 * KEY/VALUE - allow you to configure various elements of the channel
 
-NB: Values with double quotes or commas in them should be quoted: `"value with \" and \, in it"`
+NB: Values with double quotes or commas in them should be quoted: `with password "12jk1!\,@#2\"123"`
 
 
 ### gmail
