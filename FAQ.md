@@ -1,3 +1,5 @@
+## Does Inspeqtor need to run as root?
+
 By default, Inspeqtor should be run as root and I know this can make people nervous.  There's nothing in Inspeqtor that insists it run as root but it needs to be able to perform a few actions:
 
 1. Read its global config file in /etc/inspeqtor/inspeqtor.conf which usually contains passwords.
