@@ -52,7 +52,7 @@ set log_level info
 
 ## Logging
 
-Inspeqtor logs to syslog.  The output location is distro-dependent; on Ubuntu it is `/var/log/syslog`.
+Inspeqtor logs to syslog using `logger`.  The output location is distro-dependent; on Ubuntu it is `/var/log/syslog`.  If you wish to change how Inspeqtor logs, you can edit `/etc/sv/inspeqtor/log/run`. 
 
 
 
