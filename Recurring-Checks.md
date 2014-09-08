@@ -1,4 +1,4 @@
-Recurring jobs are a common requirement in applications: process new data hourly, clean up temporary files daily, create a monthly accounting report, etc.  Often though you don't know if these recurring jobs fail to process, bugs happen and they can cause jobs to silently fail.  Inspeqtor provides a recurring check for easy alerting if your recurring job does not complete as scheduled.
+Recurring jobs are a common requirement in applications: process new data hourly, clean up temporary files daily, create a weekly accounting report, etc.  Often though you don't know if these recurring jobs fail to process, bugs happen and they can cause jobs to silently fail.  Inspeqtor provides a recurring check for easy alerting if your recurring job does not complete as scheduled.
 
 ## Configuration
 
