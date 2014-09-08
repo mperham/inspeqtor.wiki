@@ -47,7 +47,6 @@ set deploy_length 300
 set cycle_time 15
 
 # controls the log verbosity
-# logging goes to /var/log/inspeqtor/current and is automatically rotated
 set log_level info
 ```
 
