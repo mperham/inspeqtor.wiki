@@ -5,13 +5,13 @@ Inspeqtor's main use case is monitoring the host machine and the critical proces
 Inspeqtor accepts commands via its command socket, usually found at `/var/run/inspeqtor.sock`.  To tell Inspeqtor a deploy is starting:
 
 ```
-echo start deploy | nc -U /var/run/inspeqtor.sock
+inspeqtorctl start deploy
 ```
 
 To tell Inspeqtor a deploy is finished:
 
 ```
-echo finish deploy | nc -U /var/run/inspeqtor.sock
+inspeqtorctl finish deploy
 ```
 
 By default, the deploy silence will time out after 5 minutes if you don't send the finish command.  You can adjust this timeout length with `set deploy_length <seconds>` in inspeqtor.conf.
