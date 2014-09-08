@@ -40,3 +40,5 @@ sv start inspeqtor
 sv stop inspeqtor
 sv restart inspeqtor
 ```
+
+Inspeqtor's logging output goes to your system's default syslog logfile.  On Ubuntu this is `/var/log/syslog`
