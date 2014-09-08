@@ -5,10 +5,10 @@ Read more about various topics:
 * [[Overview]]
 * [[Design]]
 * [Configuration](Global-Configuration)
-* Why not [[Monit]]?
 * [[Deployments]]
 * [[Commands]]
 * [[Recurring Checks]]
+* Why not [[Monit]]?
 
 ## Inspeqtor Pro
 
