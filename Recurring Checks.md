@@ -11,6 +11,6 @@ check tasks [with owner ops]
 
 ## Signaling a Job
 
-When your application runs a job, it should signal **successful completion** to Inspeqtor with the `job $NAME` command: `echo 'job cleanUp' | nc -U /var/run/inspeqtor.sock`
+When your application runs a job, it should signal **successful completion** to Inspeqtor with the `job $NAME` command: `inspeqtorctl job cleanUp`
 
 If Inspeqtor does not see a signal for each job within the specified window, it will fire off an alert.
