@@ -3,7 +3,7 @@ Recurring jobs are a common requirement in applications: process new data hourly
 ## Configuration
 
 ```
-check tasks
+check tasks [with owner ops]
   processNew hourly,
   cleanUp daily,
   accountingReport weekly
