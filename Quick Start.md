@@ -28,7 +28,8 @@ TODO
 
 ## Edit Configuration
 
-Now update Inspeqtor's [/etc/inspeqtor/inspeqtor.conf](Global-Configuration) config file so it can monitor your services and send you alerts.
+1. Update Inspeqtor's [/etc/inspeqtor/inspeqtor.conf](Global-Configuration) config file so it can monitor your services and send you alerts.
+2. Add [*.inq](INQ-Configuration) files in /etc/inspeqtor/conf.d to monitor your services and host.
 
 ## Control
 
