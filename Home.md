@@ -8,6 +8,7 @@ Read more about various topics:
 * Why not [[Monit]]?
 * [[Deployments]]
 * [[Commands]]
+* [[Recurring Checks]]
 
 ## Inspeqtor Pro
 
