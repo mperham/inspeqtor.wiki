@@ -6,4 +6,4 @@ Inspeqtor opens a Unix socket at `/var/run/inspeqtor.sock` to accept commands fr
 - **finish deploy** - tells Inspeqtor to start evaluating rule thresholds and triggering actions.
 - **info** - prints out a summary of all rules and their current status
 
-Run a command via `inspeqtorctl <data>`.
+Run a command via `inspeqtorctl <command>`.
