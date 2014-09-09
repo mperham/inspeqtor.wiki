@@ -8,4 +8,4 @@ Every Unix system comes with an init system designed to start and supervise syst
 
 # No Dependencies
 
-**Inspeqtor has no compile-time or runtime dependencies at all.**  This makes it portable, easy to install, easy to maintain, reliable and very resource-efficient.  Some other process monitoring systems (e.g. God, Bluepill, and supervisord) require a Python or Ruby runtime and/or other 3rd party libraries to be installed.  A more complex runtime stack means more things to maintain and more things that can break.
+**Inspeqtor has no runtime dependencies at all.**  This makes it portable, easy to install, easy to maintain, reliable and very resource-efficient.  Some other process monitoring systems (e.g. God, Bluepill, and supervisord) require a Python or Ruby runtime and/or other 3rd party libraries to be installed.  A more complex runtime stack means more things to maintain and more things that can break.
