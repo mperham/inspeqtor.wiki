@@ -23,7 +23,6 @@ Here's a checklist for submitting any non-trivial pull request:
 
 * do you have a test to verify proper behavior?
 * did you update Changes.md with a one-line description and give yourself credit?
-* did you update any necessary docs, packaging files?
 * do you need to update any wiki content once the PR has been accepted?
 
 ## Dependencies
