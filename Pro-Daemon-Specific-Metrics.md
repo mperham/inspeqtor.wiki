@@ -1,7 +1,5 @@
 Inspeqtor supports monitoring standard process metrics: rss/vsz memory, user/system CPU, etc.  Inspeqtor Pro supports monitoring daemon-specific metrics.
 
-Want another daemon supported?  Open an issue and describe which metrics which would be useful to monitor.
-
 # Supported Daemons
 
 - [memcached](#memcached)
@@ -9,7 +7,7 @@ Want another daemon supported?  Open an issue and describe which metrics which w
 - [redis](#redis)
 - [nginx](#nginx)
 
-Customers are welcome to request support for additional daemons.  My policy is not to expose every single metrics possible but to pick the most relevant, useful **global** metrics someone might want to monitor.  Inspeqtor Pro will not monitor context-specific metrics.  If you want to monitor something context-specific in your daemon, that's a sign you should be using a more specific tool suited to monitoring that daemon (for example, the Percona Toolkit contains a large number of useful tools for monitoring MySQL).
+Customers are welcome to request support for additional daemons, just open an issue.  My policy is not to expose every single metrics possible but to pick the most relevant, useful **global** metrics someone might want to monitor.  Inspeqtor Pro will not monitor context-specific metrics.  If you want to monitor something context-specific in your daemon, that's a sign you should be using a more specific tool suited to monitoring that daemon (for example, the Percona Toolkit contains a large number of useful tools for monitoring MySQL).
 
 You activate daemon-specific support by monitoring a daemon-specific metric in a rule for the given process.  Use `with` parameters so Inspeqtor Pro knows how to connect to the daemon correctly; the examples below show the available parameters and their default values.  Note that metrics are case-sensitive and Inspeqtor Pro does not change the metric name in any way from how the daemon outputs it except to turn any spaces to underscore (e.g. nginx's 'Active connections' -> 'Active_connections').
 
