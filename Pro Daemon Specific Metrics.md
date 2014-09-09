@@ -1,5 +1,7 @@
 Inspeqtor supports monitoring standard process metrics: rss/vsz memory, user/system CPU, etc.  Inspeqtor Pro supports monitoring daemon-specific metrics.
 
+Want another daemon supported?  Open an issue and describe which metrics which would be useful to monitor.
+
 # Supported Daemons
 
 - [memcached](#memcached)
