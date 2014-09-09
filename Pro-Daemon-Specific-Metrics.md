@@ -11,7 +11,7 @@ Want another daemon supported?  Open an issue and describe which metrics which w
 
 Customers are welcome to request support for additional daemons.  My policy is not to expose every single metrics possible but to pick the most relevant, useful **global** metrics someone might want to monitor.  Inspeqtor Pro will not monitor context-specific metrics.  If you want to monitor something context-specific in your daemon, that's a sign you should be using a more specific tool suited to monitoring that daemon (for example, the Percona Toolkit contains a large number of useful tools for monitoring MySQL).
 
-You activate daemon-specific support by monitoring a daemon-specific metric in a rule for the given process.  Use `with` parameters so Inspeqtor Pro knows how to connect to the daemon correctly; the examples below show the available parameters and their default values.  Note that metrics are case-sensitive and Inspeqtor Pro does not change the metric name in any way from how the daemon outputs it.
+You activate daemon-specific support by monitoring a daemon-specific metric in a rule for the given process.  Use `with` parameters so Inspeqtor Pro knows how to connect to the daemon correctly; the examples below show the available parameters and their default values.  Note that metrics are case-sensitive and Inspeqtor Pro does not change the metric name in any way from how the daemon outputs it except to turn any spaces to underscore (e.g. nginx's 'Active connections' -> 'Active_connections').
 
 # memcached
 
@@ -31,12 +31,12 @@ check service memcached [with hostname localhost, port 11211]
 
 # mysql
 
-Inspeqtor Pro can monitor any metric output by mysql's `show status` command; a few I suggest you consider:
+Inspeqtor Pro can monitor about 250 of the metrics output by mysql's `show status` command; a few I suggest you consider:
 
 - Max_used_connections - The max number of connections that have been in use simultaneously since the server started.
 - Open_files - the number of files mysql has open currently
 - Slow_queries - the number of slow queries executed by the server
-- Seconds_Behind_Master - the number of seconds the replication slave is behind the master
+- Queries - the number of queries performed during the last cycle
 
 Determining the threshold for each metric is up to you, there's no "right" value for everyone.
 
@@ -53,7 +53,7 @@ Inspeqtor Pro's mysql support includes the ability to monitor replication.  The 
 
 # Redis
 
-Inspeqtor Pro can monitor any metric output by `redis-cli info`; a few I suggest you consider:
+Inspeqtor Pro can monitor most of the metrics output by `redis-cli info`; a few I suggest you consider:
 
 - connected_clients - the number of open connections to Redis
 - latest_fork_usec - how long did it take Redis to fork for persistence, slow forks could mean that Redis is too large and needs to be pruned or that the machine is overloaded.
