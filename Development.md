@@ -6,6 +6,7 @@ brew install go
 export GOPATH=~
 git clone git://github.com/mperham/inspeqtor ~/src/inspeqtor
 cd ~/src/inspeqtor
+make prepare
 make
 
 ok  	inspeqtor	0.029s
