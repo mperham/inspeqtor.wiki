@@ -35,10 +35,22 @@ TODO
 
 To start or stop Inspeqtor:
 
+### CentOS 6 / Ubuntu
+
 ```
-sv start inspeqtor
-sv stop inspeqtor
-sv restart inspeqtor
+start inspeqtor
+stop inspeqtor
+restart inspeqtor
 ```
 
-Inspeqtor's logging output goes to your system's default syslog logfile.  On Ubuntu this is `/var/log/syslog`
+Inspeqtor logs to STDOUT only.  It's up to the operating system and init system to send that output somewhere.  In Ubuntu 14.04 LTS, Inspeqtor's logs go to `/var/log/upstart/inspeqtor.log`.
+
+### CentOS 7
+
+```
+systemctl start inspeqtor
+systemctl stop inspeqtor
+systemctl restart inspeqtor
+```
+
+Inspeqtor logs to STDOUT only.  It's up to the operating system and init system to send that output somewhere.  In CentOS 7, Inspeqtor's logs go to `/var/log/messages`.
