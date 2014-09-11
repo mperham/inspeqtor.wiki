@@ -24,7 +24,9 @@ sudo apt-get install inspeqtor
 
 ### CentOS / Fedora
 
-TODO
+```
+yum install inspeqtor
+```
 
 ## Control
 
