@@ -10,7 +10,7 @@ It does this by scanning important machine and process metrics every 15 seconds 
 
 ## Installation
 
-Inspeqtor requires a 64-bit install of Linux 3.0+.
+Inspeqtor requires a 64-bit install of Linux 3.0+.  I test Inspeqtor on CentOS 7 and Ubuntu 14.04 LTS servers.
 
 ### Ubuntu / Debian
 
@@ -25,11 +25,6 @@ sudo apt-get install inspeqtor
 ### CentOS / Fedora
 
 TODO
-
-## Edit Configuration
-
-1. Update Inspeqtor's [/etc/inspeqtor/inspeqtor.conf](Global-Configuration) config file so it can monitor your services and send you alerts.
-2. Add [*.inq](INQ-Configuration) files in /etc/inspeqtor/conf.d to monitor your services and host.
 
 ## Control
 
@@ -54,3 +49,9 @@ systemctl restart inspeqtor
 ```
 
 Inspeqtor logs to STDOUT only.  It's up to the operating system and init system to send that output somewhere.  In CentOS 7, Inspeqtor's logs go to `/var/log/messages`.
+
+
+## Edit Configuration
+
+1. Update Inspeqtor's [/etc/inspeqtor/inspeqtor.conf](Global-Configuration) config file so it can monitor your services and send you alerts.
+2. Add [*.inq](INQ-Configuration) files in /etc/inspeqtor/conf.d to monitor your services and host.
