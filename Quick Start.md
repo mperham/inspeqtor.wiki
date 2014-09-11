@@ -51,7 +51,9 @@ systemctl restart inspeqtor
 Inspeqtor logs to STDOUT only.  It's up to the operating system and init system to send that output somewhere.  In CentOS 7, Inspeqtor's logs go to `/var/log/messages`.
 
 
-## Edit Configuration
+## Customize
 
-1. Update Inspeqtor's [/etc/inspeqtor/inspeqtor.conf](Global-Configuration) config file so it can monitor your services and send you alerts.
+Once installed, you'll now need to customize Inspeqtor:
+
+1. Update Inspeqtor's [/etc/inspeqtor/inspeqtor.conf](Global-Configuration) config file so it can send you alerts.
 2. Add [*.inq](INQ-Configuration) files in /etc/inspeqtor/conf.d to monitor your services and host.
