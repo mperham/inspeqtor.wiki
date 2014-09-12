@@ -13,7 +13,7 @@ Follow the directions below for your platform to install Inspeqtor Pro.
 3. Place the license file in `/etc/inspeqtor/license.bin`
 4. Restart Inspeqtor:
 
-  `sudo sv restart inspeqtor`
+  `sudo initctl restart inspeqtor`
 
 # Redhat / Fedora / CentOS
 
