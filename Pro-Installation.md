@@ -4,16 +4,15 @@ Follow the directions below for your platform to install Inspeqtor Pro.
 
 # Ubuntu / Debian
 
-1. Add the Contributed Systems repository with URL provided in your email:
+Inspeqtor Pro is not distro-specific so the DEB repository URL might look unusual to you.
 
-  `sudo apt-add-repository 'deb <URL> all non-free'`
-2. Install the package:
-
-  `sudo apt-get install inspeqtor-pro`
-3. Place the license file in `/etc/inspeqtor/license.bin`
-4. Restart Inspeqtor:
-
-  `sudo initctl restart inspeqtor`
+```
+apt-get install -y apt-transport-https
+apt-add-repository 'deb <URL> all non-free'
+apt-get install inspeqtor-pro
+# Place the license file in /etc/inspeqtor/license.bin
+initctl restart inspeqtor
+```
 
 # Redhat / Fedora / CentOS
 
