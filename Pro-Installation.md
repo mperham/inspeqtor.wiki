@@ -44,7 +44,7 @@ initctl restart inspeqtor || systemctl restart inspeqtor
 
 # Phone Home
 
-Inspeqtor Pro "phones home" once per day to give me a rough idea of host count in use.  If you don't want this behavior, you'll need to purchase the site license option.  Machines running on a site license do not phone home.
+Inspeqtor Pro "phones home" once per day to give me a rough idea of host count in use.  If you don't want this behavior, you can purchase the site license option as machines running with a site license do not phone home.
 
 # Uninstall
 
