@@ -41,3 +41,17 @@ initctl restart inspeqtor || systemctl restart inspeqtor
 # Phone Home
 
 Inspeqtor Pro "phones home" once per day to give me a rough idea of host count in use.  If you don't want this behavior, you'll need to purchase the site license option.  Machines running on a site license do not phone home.
+
+# Uninstall
+
+Bummer, send me an email with feedback 
+
+```
+# fedora/redhat/centos
+yum remove inspeqtor-pro
+rm -f /etc/yum.repos.d/inspeqtor-pro.repo
+
+# debian/ubuntu
+apt-get remove inspeqtor-pro
+# remove contribsys line from /etc/apt/sources.list
+```
