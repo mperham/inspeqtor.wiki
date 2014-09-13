@@ -44,7 +44,7 @@ Inspeqtor Pro "phones home" once per day to give me a rough idea of host count i
 
 # Uninstall
 
-Bummer, send me an email with feedback if there's something I can do to improve Inspeqtor Pro: [mike&#64;contribsys.com](mailto:mike&amp;#64;contribsys.com).
+Bummer, send me an email with feedback if there's something I can do to improve Inspeqtor Pro: [mike&#64;contribsys.com](mailto:mike&#64;contribsys.com).
 
 ```
 # fedora/redhat/centos
