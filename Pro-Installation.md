@@ -6,8 +6,8 @@ Follow the directions below for your platform to install Inspeqtor Pro.
 
 Create this source list file so you can install Inspeqtor Pro DEBs.  Be sure to replace USER:PWD with the values in your welcome email.
 
+/etc/apt/sources.list.d/inspeqtor-pro.list
 ```
-$ more /etc/apt/sources.list.d/inspeqtor-pro.list 
 deb https://USER:PWD@dl.contribsys.com/inspeqtor-pro/apt all non-free
 ```
 
