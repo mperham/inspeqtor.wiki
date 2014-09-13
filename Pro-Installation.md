@@ -4,19 +4,39 @@ Follow the directions below for your platform to install Inspeqtor Pro.
 
 # Ubuntu / Debian
 
-Inspeqtor Pro is not distro-specific so the DEB repository URL might look unusual to you.
+Run these commands to install Inspeqtor Pro.  Be sure to replace USER:PWD with the values in your welcome email.
 
 ```
 apt-get install -y apt-transport-https
-apt-add-repository 'deb <URL> all non-free'
+apt-add-repository 'deb https://USER:PWD@dl.contribsys.com/inspeqtor-pro all non-free'
 apt-get install inspeqtor-pro
 # Place the license file in /etc/inspeqtor/license.bin
+# Restart inspeqtor to run the new Pro binary
 initctl restart inspeqtor
 ```
 
 # Redhat / Fedora / CentOS
 
-Coming as soon as someone helps me with RPM creation.  If you know RPMs well, take a look at the Inspeqtor `build_rpm` Makefile target and improve it!
+Create this repo file so you can install the Inspeqtor Pro RPMs.  Be sure to replace USER:PWD with the values in your welcome email.
+
+```
+$ more /etc/yum.repos.d/inspeqtor-pro.repo 
+[inspeqtor-pro]
+name=Contributed Systems Inspeqtor Pro repo
+baseurl=https://USER:PWD@dl.contribsys.com/inspeqtor-pro/yum
+enabled=1
+gpgcheck=1
+gpgkey=https://dl.contribsys.com/gpg.key
+```
+
+Install the package!
+
+```
+yum install inspeqtor-pro
+# place your license file in /etc/inspeqtor/license.bin
+# restart inspeqtor to run the new Inspeqtor Pro binary
+initctl restart inspeqtor || systemctl restart inspeqtor
+```
 
 # Phone Home
 
