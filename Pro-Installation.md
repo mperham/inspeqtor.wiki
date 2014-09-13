@@ -4,11 +4,18 @@ Follow the directions below for your platform to install Inspeqtor Pro.
 
 # Ubuntu / Debian
 
-Run these commands to install Inspeqtor Pro.  Be sure to replace USER:PWD with the values in your welcome email.
+Create this source list file so you can install Inspeqtor Pro DEBs.  Be sure to replace USER:PWD with the values in your welcome email.
+
+```
+$ more /etc/apt/sources.list.d/inspeqtor-pro.list 
+deb https://USER:PWD@dl.contribsys.com/inspeqtor-pro/apt all non-free
+```
+
+Run these commands:
 
 ```
 apt-get install -y apt-transport-https
-apt-add-repository 'deb https://USER:PWD@dl.contribsys.com/inspeqtor-pro all non-free'
+apt-get update
 apt-get install inspeqtor-pro
 # Place the license file in /etc/inspeqtor/license.bin
 # Restart inspeqtor to run the new Pro binary
@@ -17,7 +24,7 @@ initctl restart inspeqtor
 
 # Redhat / Fedora / CentOS
 
-Create this repo file so you can install the Inspeqtor Pro RPMs.  Be sure to replace USER:PWD with the values in your welcome email.
+Create this repo file so you can install Inspeqtor Pro RPMs.  Be sure to replace USER:PWD with the values in your welcome email.
 
 ```
 $ more /etc/yum.repos.d/inspeqtor-pro.repo 
@@ -53,5 +60,5 @@ rm -f /etc/yum.repos.d/inspeqtor-pro.repo
 
 # debian/ubuntu
 apt-get remove inspeqtor-pro
-# remove contribsys line from /etc/apt/sources.list
+rm -f /etc/apt/sources.list.d/inspeqtor-pro.list
 ```
