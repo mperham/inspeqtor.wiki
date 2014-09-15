@@ -40,11 +40,6 @@ env HOME=/home/deploy
 respawn
 respawn limit 3 30
 
-# Allow a TERM signal from any source to stop Sidekiq cleanly.
-# TERM is sent by sidekiqctl when stopping.
-# Without declaring these as normal exit codes, it will respawn.
-normal exit 0 TERM
-
 script
 # scripts run in /bin/sh by default
 # respawn as bash so we can source in rbenv
