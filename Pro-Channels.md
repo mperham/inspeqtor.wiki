@@ -1,4 +1,4 @@
-In Inspeqtor you "route" alerts to a "team" via a "channel", e.g. `send alerts to <team> via <channel>`.  Inspeqtor only supports email as a channel.  Inspeqtor Pro adds support for other channels besides email.
+In Inspeqtor you send alerts to a "team" via a "channel", e.g. `send alerts to <team> via <channel>`.  Inspeqtor only supports email as a channel.  Inspeqtor Pro adds support for other channels besides email.
 
 # Slack
 
