@@ -19,7 +19,7 @@ ExecReload=/bin/kill -HUP $MAINPID
 StandardOutput=syslog
 StandardError=syslog
 SyslogIdentifier=inspeqtor
-# need to set these if you want systemd to restart our service if it crashes!
+# need to set these if you want systemd to restart the service if it crashes!
 RestartSec=1
 Restart=on-failure
 
