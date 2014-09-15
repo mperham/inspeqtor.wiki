@@ -7,7 +7,6 @@ Read more about various topics:
 * [Configuration](Global-Configuration)
 * [[Deployments]]
 * [[Commands]]
-* [[Recurring Checks]]
 * Why not [[Monit]]?
 
 ## Inspeqtor Pro
