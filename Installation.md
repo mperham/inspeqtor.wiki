@@ -1,12 +1,4 @@
-Inspeqtor is designed for developers running business-critical services on a machine.  It can answer questions like:
-
-* Is my application leaking or using too much memory?
-* Is my service burning too much CPU time?
-* Are my disks running out of space?
-* Is my machine swapping to disk, hurting performance?
-* Is my host overloaded with work?
-
-It does this by scanning important machine and process metrics every 15 seconds and comparing them to simple rules you define.
+Inspeqtor is designed for developers running business-critical services on a machine and will verify everything is running ok, according to rules you define.
 
 ## Installation
 
