@@ -23,14 +23,14 @@ NB: Values with double quotes or commas in them should be quoted: `with password
 
 ```
 send alerts to ops 
-  via gmail with username mygmail@example.com, password foobarBaz, email ops@example.com
+  via gmail with username mygmail@example.com, password foobarBaz, to_email ops@example.com
 ```
 
 ### email
 
 ```
 send alerts to accounting 
-  via email with username bubba, password "correct horse battery staple", hostname smtp.example.com, email accounting@example.com
+  via email with username bubba, password "correct horse battery staple", smtp_server smtp.example.com, to_email accounting@example.com
 ```
 
 Your SMTP server must accept TLS connections on port 587.
@@ -52,8 +52,7 @@ set log_level info
 
 ## Logging
 
-Inspeqtor logs to syslog using `logger`.  The output location is distro-dependent; on Ubuntu it is `/var/log/syslog`.  If you wish to change how Inspeqtor logs, you can edit `/etc/sv/inspeqtor/log/run`. 
-
+Inspeqtor logs to STDOUT only.  The output location is distro-dependent; on Ubuntu it is `/var/log/upstart/inspeqtor.log`.  On CentOS 7, inspeqtor logging goes to `/var/log/messages`.
 
 
 Next: [[INQ Configuration]]
