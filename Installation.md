@@ -32,7 +32,7 @@ stop inspeqtor
 restart inspeqtor
 ```
 
-Inspeqtor logs to STDOUT only.  It's up to the operating system and init system to send that output somewhere.  In Ubuntu 14.04 LTS, Inspeqtor's log output goes to `/var/log/upstart/inspeqtor.log`.
+Inspeqtor logs to stdout.  It's up to the operating system and init system to send that output somewhere.  In Ubuntu 14.04 LTS, Inspeqtor's log output goes to `/var/log/upstart/inspeqtor.log`.
 
 ### CentOS 7 with systemd
 
@@ -42,7 +42,7 @@ systemctl stop inspeqtor
 systemctl restart inspeqtor
 ```
 
-Inspeqtor logs to STDOUT only.  It's up to the operating system and init system to send that output somewhere.  In CentOS 7, Inspeqtor's log output goes to `/var/log/messages`.
+Inspeqtor logs to syslog.  It's up to the operating system and init system to send that output somewhere.  In CentOS 7, Inspeqtor's syslog output goes to `/var/log/messages`.
 
 
 ## Customize
