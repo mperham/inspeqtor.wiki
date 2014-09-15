@@ -43,3 +43,7 @@ systemctl enable inspeqtor
 # start or restart inspeqtor as necessary
 systemctl restart inspeqtor
 ```
+
+# Examples
+
+See your own system's `/usr/lib/systemd/system` directory for various examples.
