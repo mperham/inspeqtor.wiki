@@ -2,7 +2,7 @@ Inspeqtor's main use case is monitoring the host machine and the critical proces
 
 ## Triggering a Deploy
 
-Inspeqtor accepts commands via its command socket, usually found at `/var/run/inspeqtor.sock`.  To tell Inspeqtor a deploy is starting:
+To tell Inspeqtor a deploy is starting:
 
 ```
 inspeqtorctl start deploy
