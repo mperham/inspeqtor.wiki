@@ -13,9 +13,13 @@ After=syslog.target network.target
 [Service]
 Type=simple
 ExecStart=/usr/bin/inspeqtor -c /etc/inspeqtor -s /var/run/inspeqtor.sock
+# allow `systemctl reload inspeqtor`
+ExecReload=/bin/kill -HUP $MAINPID
+# Inspeqtor logs to STDOUT, route that output to the system's syslog daemon
 StandardOutput=syslog
 StandardError=syslog
 SyslogIdentifier=inspeqtor
+# need to set these if you want systemd to restart our service if it crashes!
 RestartSec=1
 Restart=on-failure
 
