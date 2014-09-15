@@ -22,3 +22,42 @@ respawn limit 5 5
 # run inspeqtor with this command
 exec /usr/bin/inspeqtor -c /etc/inspeqtor -s /var/run/inspeqtor.sock
 ```
+
+## Sidekiq
+
+Sidekiq is a Ruby-based daemon.  It can be a little more complicated to start a Ruby daemon if you are using something like RVM, rbenv or chruby to manage your rubies.  We'll need to declare a custom script to handle the setup.
+
+```
+start on runlevel [2345]
+stop on runlevel [016]
+
+# start Sidekiq under a non-root user
+setuid deploy
+setgid deploy
+env HOME=/home/deploy
+
+# explained above
+respawn
+respawn limit 3 30
+
+# Allow a TERM signal from any source to stop Sidekiq cleanly.
+# TERM is sent by sidekiqctl when stopping.
+# Without declaring these as normal exit codes, it will respawn.
+normal exit 0 TERM
+
+script
+# scripts run in /bin/sh by default
+# respawn as bash so we can source in rbenv
+exec /bin/bash <<EOT
+  # use syslog for logging
+  exec &> /dev/kmsg
+
+  # pull in system rbenv
+  source /etc/profile.d/rbenv.sh
+
+  cd /opt/myapp/current
+  # we are using a Bundler binstub to start Sidekiq
+  exec bin/sidekiq -e production
+EOT
+end script
+```
