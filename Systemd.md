@@ -36,8 +36,10 @@ When installed, Inspeqtor runs the following commands:
 ```
 # pull in the latest unit files
 systemctl daemon-reload
+
 # ensure the symlink is created in /etc/systemd
 systemctl enable inspeqtor
+
 # start or restart inspeqtor as necessary
 systemctl restart inspeqtor
 ```
