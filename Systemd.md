@@ -9,7 +9,9 @@ Inspeqtor's service unit file in `/usr/lib/systemd/system/inspeqtor.service` is 
 # don't start until the network and logging subsystems are available
 After=syslog.target network.target
 
-# For more info, see http://0pointer.de/public/systemd-man/systemd.service.html
+# For more info, see:
+# http://0pointer.de/public/systemd-man/systemd.service.html
+# http://0pointer.de/public/systemd-man/systemd.exec.html
 [Service]
 Type=simple
 ExecStart=/usr/bin/inspeqtor -c /etc/inspeqtor -s /var/run/inspeqtor.sock
