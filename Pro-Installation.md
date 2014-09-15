@@ -1,6 +1,6 @@
 Follow the directions below for your platform to install Inspeqtor Pro.
 
-**Inspeqtor Pro will not work without the license file you receive in email.**
+**Inspeqtor Pro will not start without the license file you receive in email.**
 
 # Ubuntu / Debian
 
