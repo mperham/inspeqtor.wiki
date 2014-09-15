@@ -10,24 +10,19 @@ It does this by scanning important machine and process metrics every 15 seconds 
 
 ## Installation
 
-Inspeqtor requires a 64-bit install of Linux 3.0+.  I test Inspeqtor on CentOS 7 and Ubuntu 14.04 LTS servers.
-
-Inspeqtor binaries are available via [packagecloud.io](https://packagecloud.io).
-
-### Install Packagecloud
-
-Go to the [Inspeqtor release repository](https://packagecloud.io/contribsys/inspeqtor/install) and follow the directions for your platform.
+Inspeqtor requires a 64-bit install of Linux 3.0+.  I test Inspeqtor on CentOS 7 and Ubuntu 14.04 LTS servers.  Inspeqtor binaries are available via [packagecloud.io](https://packagecloud.io/contribsys/inspeqtor).  Many thanks to them for running a great, free service for Open Source projects!
 
 ### Ubuntu / Debian
 
 ```
-sudo apt-get update
+curl https://packagecloud.io/install/repositories/contribsys/inspeqtor/script.deb | sudo bash
 sudo apt-get install inspeqtor
 ```
 
 ### CentOS / Fedora
 
 ```
+curl https://packagecloud.io/install/repositories/contribsys/inspeqtor/script.rpm | sudo bash
 sudo yum install inspeqtor
 ```
 
