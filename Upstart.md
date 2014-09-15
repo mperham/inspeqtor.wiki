@@ -1,6 +1,6 @@
 Upstart is the init system used by CentOS 6 and previous Ubuntu releases.  CentOS 7 and future Ubuntu releases (14.10 and up) use systemd instead.
 
-Using upstart to manage your daemon isn't hard.  Here's a few examples to get you started building your own Upstart integration.
+Using upstart to manage your service isn't hard.  You'll create a file `/etc/init/<service>.conf` with instructions telling Upstart how to start and stop your service.  Here's a few examples to get you started building your own Upstart integration.
 
 ## Inspeqtor
 
