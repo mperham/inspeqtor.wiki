@@ -21,10 +21,9 @@ initctl restart inspeqtor
 
 # Redhat / Fedora / CentOS
 
-Create this repo file so you can install Inspeqtor Pro RPMs.  Be sure to replace USER:PWD with the values in your welcome email.
+Place this file in `/etc/yum.repos.d/inspeqtor-pro.repo` so you can install Inspeqtor Pro RPMs.  Be sure to replace USER:PWD with the values in your welcome email.
 
 ```
-$ more /etc/yum.repos.d/inspeqtor-pro.repo 
 [inspeqtor-pro]
 name=Contributed Systems Inspeqtor Pro repo
 baseurl=https://USER:PWD@dl.contribsys.com/inspeqtor-pro/yum
