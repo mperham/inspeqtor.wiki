@@ -18,7 +18,7 @@ curl https://packagecloud.io/install/repositories/contribsys/inspeqtor/script.rp
 sudo yum install inspeqtor
 ```
 
-**Note**: the packages are not distro-specific since they contain a standalone binary.  You can install the .deb on any Debian system, as long as it has Upstart or Systemd.  Same with the .rpm and any Redhat-based system.
+**Note**: the packages are not distro-specific since they contain a standalone binary.  You can install the .deb on any Debian system, as long as it uses Upstart or Systemd as its init system.  Same with the .rpm and any Redhat-based system.
 
 ## Control
 
