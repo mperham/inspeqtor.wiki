@@ -44,9 +44,6 @@ script
 # scripts run in /bin/sh by default
 # respawn as bash so we can source in rbenv
 exec /bin/bash <<EOT
-  # use syslog for logging
-  exec &> /dev/kmsg
-
   # pull in system rbenv
   source /etc/profile.d/rbenv.sh
 
