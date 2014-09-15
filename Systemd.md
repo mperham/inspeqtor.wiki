@@ -46,4 +46,4 @@ systemctl restart inspeqtor
 
 # Examples
 
-See your own system's `/usr/lib/systemd/system` directory for various examples.
+See your own system's `/usr/lib/systemd/system` directory for more examples.
