@@ -12,19 +12,20 @@ It does this by scanning important machine and process metrics every 15 seconds 
 
 Inspeqtor requires a 64-bit install of Linux 3.0+.  I test Inspeqtor on CentOS 7 and Ubuntu 14.04 LTS servers.
 
+Inspeqtor binaries are available via [packagecloud.io](https://packagecloud.io).  Go to the Inspeqtor release repository, install it for your platform and then install the `inspeqtor` package.
+
 ### Ubuntu / Debian
 
-Add Inspeqtor's .deb repository to your package source list:
-
 ```
-echo "deb http://dl.bintray.com/contribsys/releases-deb /" | tee -a /etc/apt/sources.list
-apt-get update
-apt-get install inspeqtor
+# add packagecloud
+sudo apt-get update
+sudo apt-get install inspeqtor
 ```
 
 ### CentOS / Fedora
 
 ```
+# add packagecloud
 yum install inspeqtor
 ```
 
@@ -32,7 +33,7 @@ yum install inspeqtor
 
 To start or stop Inspeqtor:
 
-### CentOS 6 / Ubuntu
+### CentOS 6 / Ubuntu with Upstart
 
 ```
 start inspeqtor
@@ -40,9 +41,9 @@ stop inspeqtor
 restart inspeqtor
 ```
 
-Inspeqtor logs to STDOUT only.  It's up to the operating system and init system to send that output somewhere.  In Ubuntu 14.04 LTS, Inspeqtor's logs go to `/var/log/upstart/inspeqtor.log`.
+Inspeqtor logs to STDOUT only.  It's up to the operating system and init system to send that output somewhere.  In Ubuntu 14.04 LTS, Inspeqtor's log output goes to `/var/log/upstart/inspeqtor.log`.
 
-### CentOS 7
+### CentOS 7 with systemd
 
 ```
 systemctl start inspeqtor
@@ -50,7 +51,7 @@ systemctl stop inspeqtor
 systemctl restart inspeqtor
 ```
 
-Inspeqtor logs to STDOUT only.  It's up to the operating system and init system to send that output somewhere.  In CentOS 7, Inspeqtor's logs go to `/var/log/messages`.
+Inspeqtor logs to STDOUT only.  It's up to the operating system and init system to send that output somewhere.  In CentOS 7, Inspeqtor's log output goes to `/var/log/messages`.
 
 
 ## Customize
