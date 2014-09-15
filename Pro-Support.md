@@ -4,4 +4,4 @@ Inspeqtor Pro customers may email to support&#64;contribsys.com for priority sup
 
 ## Priority Support
 
-Covers 1 incident per quarter, with a max response time of 2 working days. Scope is limited to Inspeqtor and Inspeqtor Pro features and APIs, not your services or infrastructure.  For Pro support, email [support&#64;contribsys.com](mailto:support@contribsys.com).
+Covers 1 incident per quarter, with a max response time of 2 working days. Scope is limited to Inspeqtor and Inspeqtor Pro features, init integration and APIs.  For Pro support, email [support&#64;contribsys.com](mailto:support@contribsys.com).
