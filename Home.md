@@ -7,7 +7,7 @@ Read more about various topics:
 * [Configuration](Global-Configuration)
 * [[Deployments]]
 * [[Commands]]
-* Why not [[Monit]]?
+* Why not [X](Other-Solutions)?
 
 ## Inspeqtor Pro
 
