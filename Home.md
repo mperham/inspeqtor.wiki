@@ -19,3 +19,5 @@ Features
 * [[Pro Channels]]
 * [[Pro Initd]]
 * [[Pro Support]]
+
+Features which help team collaboration or aren't considered "best practice" go into Inspeqtor Pro.
