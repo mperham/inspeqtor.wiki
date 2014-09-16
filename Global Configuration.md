@@ -21,15 +21,15 @@ NB: Values with double quotes or commas in them should be quoted: `with password
 ### gmail
 
 ```
-send alerts
-  via gmail with username mygmail@example.com, password foobarBaz, to_email ops@example.com
+send alerts via gmail with 
+  username mygmail@example.com, password foobarBaz, to_email ops@example.com
 ```
 
 ### email
 
 ```
-send alerts
-  via email with username bubba, password "correct horse battery staple", smtp_server smtp.example.com, to_email accounting@example.com
+send alerts via email with 
+  username bubba, password "correct horse battery staple", smtp_server smtp.example.com, to_email accounting@example.com
 ```
 
 Your SMTP server must accept TLS connections on port 587.
