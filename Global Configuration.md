@@ -6,15 +6,14 @@ Global configuration resides in `/etc/inspeqtor/inspeqtor.conf`.  There is where
 
 ## Alert Routes
 
-An alert route tells Inspeqtor how to contact a team.  The generic syntax looks like this:
+An alert route tells Inspeqtor how to alert you.  The generic syntax looks like this:
 
 ```
-send alerts [to $TEAMNAME] via $CHANNEL with $KEY $VALUE, $KEY $VALUE
+send alerts via $CHANNEL with $KEY $VALUE, $KEY $VALUE
 ```
 
-* TEAMNAME - if you don't include `to $TEAMNAME`, it indicates this is the default alert route.
 * CHANNEL - Inspeqtor supports two channels: `email` and `gmail`.  `gmail` is just an alias for email which automatically fills in Google's SMTP setup for you.
-* KEY/VALUE - allow you to configure various elements of the channel
+* KEY/VALUE - allow you to configure various elements of the email configuration
 
 NB: Values with double quotes or commas in them should be quoted: `with password "12jk1!,@#2\"123"`
 
@@ -22,14 +21,14 @@ NB: Values with double quotes or commas in them should be quoted: `with password
 ### gmail
 
 ```
-send alerts to ops 
+send alerts
   via gmail with username mygmail@example.com, password foobarBaz, to_email ops@example.com
 ```
 
 ### email
 
 ```
-send alerts to accounting 
+send alerts
   via email with username bubba, password "correct horse battery staple", smtp_server smtp.example.com, to_email accounting@example.com
 ```
 
