@@ -30,4 +30,4 @@ check host
   if cpu(idle) < 10% then alert
 ```
 
-I hope Inspeqtor's rules are simple and intuitive by comparison.
+I hope Inspeqtor's rules are simple to configure and easy to read by comparison.
