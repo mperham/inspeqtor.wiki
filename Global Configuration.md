@@ -1,8 +1,4 @@
-Inspeqtor has two configuration points: /etc/inspeqtor/inspeqtor.conf ("global") and /etc/inspeqtor/conf.d/*.inq ("inq").
-
-# Global
-
-Global configuration resides in `/etc/inspeqtor/inspeqtor.conf`.  There is where you tell Inspeqtor how to route alerts to you or other teams.
+Global configuration resides in `/etc/inspeqtor/inspeqtor.conf`.
 
 ## Alert Routes
 
