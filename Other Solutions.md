@@ -10,7 +10,7 @@ Inspeqtor is heavily influenced by monit but is **designed for application engin
 
 ## Collectd
 
-Collectd is designed to collect machine and process metrics and pipe them to a central aggregator, it was not designed to monitor metrics.  Notifications were added well after the project started and are written in XML:
+Collectd is designed to collect machine and process metrics and pipe them to a central aggregator, it was not designed to monitor metrics.  Rules were added well after the project started and are written in XML:
 
 ```
 <Threshold>
