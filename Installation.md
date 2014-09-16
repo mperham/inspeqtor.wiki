@@ -1,7 +1,3 @@
-Inspeqtor is designed for developers running business-critical services on a machine and will verify everything is running ok, according to rules you define.
-
-## Installation
-
 Inspeqtor requires a 64-bit install of Linux 3.0+.  I test Inspeqtor on CentOS 7 and Ubuntu 14.04 LTS servers.  Inspeqtor binaries are available via [packagecloud.io](https://packagecloud.io/contribsys/inspeqtor).  Many thanks to them for running a great, free service for Open Source projects!
 
 ### Ubuntu 12.04 and 14.04
