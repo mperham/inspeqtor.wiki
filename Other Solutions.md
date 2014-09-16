@@ -1,4 +1,4 @@
-Inspeqtor is not a unique snowflake, there are other packages that do similar things:
+Inspeqtor is not a unique snowflake, there are other packages that do similar things.  Why did I build Inspeqtor if these things already exist?
 
 ## Monit
 
@@ -31,3 +31,9 @@ check host
 ```
 
 I hope Inspeqtor's rules are simple to configure and easy to read by comparison.
+
+## Complexity
+
+You'll notice a theme in much of the software I write: simplicity.  Complexity compounds exponentially as features are added; I've always believed in drawing a firm line in what my software does but also **what it won't do**.  Much of Inspeqtor's competition tries to be as pluggable and generic as possible to solve everyone's problem but making the product that little bit harder to use for everyone.
+
+I hope people appreciate this focus and understand its value.
