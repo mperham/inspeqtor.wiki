@@ -2,7 +2,7 @@ With Inspeqtor Pro, you can route alerts for different components to different t
 
 ## Global
 
-In your global configuration, you add a new alert route for each team or team member:
+In your global configuration, you add a new alert route for each team or team member with `send alerts to <NAME>`:
 
 ```
 send alerts to mike via gmail with 
