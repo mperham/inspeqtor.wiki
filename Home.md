@@ -17,6 +17,7 @@ Features
 
 * [[Pro Daemon Specific Metrics]]
 * [[Pro Channels]]
+* [[Pro Ownership]]
 * [[Pro Initd]]
 * [[Pro Support]]
 
