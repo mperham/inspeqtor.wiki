@@ -1,4 +1,4 @@
-Inspeqtor supports monitoring standard process metrics: memory usage and user/system CPU.  Inspeqtor Pro supports monitoring daemon-specific metrics.
+Inspeqtor supports monitoring daemon-specific metrics.
 
 # Supported Daemons
 
@@ -7,13 +7,13 @@ Inspeqtor supports monitoring standard process metrics: memory usage and user/sy
 - [redis](#redis)
 - [nginx](#nginx)
 
-Customers are welcome to request support for additional daemons, just open an issue.  My policy is not to expose every single metric possible but to pick the most relevant, useful **global** metrics someone might want to monitor.  Inspeqtor Pro will not monitor context-specific metrics.  If you want to monitor something context-specific in your daemon, that's a sign you should be using a more specific tool suited to monitoring that daemon (for example, the Percona Toolkit contains a large number of useful tools for monitoring MySQL).
+My policy is not to expose every single metric possible but to pick the most relevant, useful **global** metrics someone might want to monitor.  Inspeqtor Pro will not monitor context-specific metrics.  If you want to monitor something context-specific in your daemon, that's a sign you should be using a more specific tool suited to monitoring that daemon (for example, the Percona Toolkit contains a large number of useful tools for monitoring MySQL).
 
-You activate daemon-specific support by monitoring a daemon-specific metric in a rule for the given process.  Use `with` parameters so Inspeqtor Pro knows how to connect to the daemon correctly; the examples below show the available parameters and their default values.  Note that metrics are case-sensitive and Inspeqtor Pro does not change the metric name in any way from how the daemon outputs it except to turn any spaces to underscore (e.g. nginx's 'Active connections' -> 'Active_connections').
+You activate daemon-specific support by monitoring a daemon-specific metric in a rule for the given process.  Use `with` parameters so Inspeqtor knows how to connect to the daemon correctly; the examples below show the available parameters and their default values.  Note that metrics are case-sensitive and Inspeqtor does not change the metric name in any way from how the daemon outputs it except to turn any spaces to underscore (e.g. nginx's 'Active connections' -> 'Active_connections').
 
 # memcached
 
-Inspeqtor Pro can monitor any metric output by memcached's `stats` command; a few I suggest you consider:
+Inspeqtor can monitor any metric output by memcached's `stats` command; a few I suggest you consider:
 
 - curr_connections - the number of open connections to memcached
 - cmd_get - number of get operations
@@ -29,7 +29,7 @@ check service memcached [with hostname localhost, port 11211]
 
 # mysql
 
-Inspeqtor Pro can monitor about 250 of the metrics output by mysql's `show status` command; a few I suggest you consider:
+Inspeqtor can monitor about 250 of the metrics output by mysql's `show status` command; a few I suggest you consider:
 
 - Max_used_connections - The max number of connections that have been in use simultaneously since the server started.
 - Open_files - the number of files mysql has open currently
@@ -47,11 +47,11 @@ check service percona-server [with hostname localhost, port 3306, username root,
 
 ## Replication
 
-Inspeqtor Pro's mysql support includes the ability to monitor replication.  The `Seconds_Behind_Master` metric is available to monitor if the mysql instance is a slave.  If replication is not running mysql will return NULL for Seconds_Behind_Master; in this case, Inspeqtor Pro will return the special constant 999999, ensuring the rule will trigger if replication stops for some reason. 
+Inspeqtor's mysql support includes the ability to monitor replication.  The `Seconds_Behind_Master` metric is available to monitor if the mysql instance is a slave.  If replication is not running mysql will return NULL for Seconds_Behind_Master; in this case, Inspeqtor will return the special constant 999999, ensuring the rule will trigger if replication stops for some reason. 
 
 # Redis
 
-Inspeqtor Pro can monitor most of the metrics output by `redis-cli info`; a few I suggest you consider:
+Inspeqtor can monitor most of the metrics output by `redis-cli info`; a few I suggest you consider:
 
 - connected_clients - the number of open connections to Redis
 - latest_fork_usec - how long did it take Redis to fork for persistence, slow forks could mean that Redis is too large and needs to be pruned or that the machine is overloaded.
@@ -69,7 +69,7 @@ check service redis-6379 [with hostname localhost, password <none>, port 6379, s
 
 # Nginx
 
-Inspeqtor Pro can monitor the output of nginx's [http_stub_status module](http://nginx.org/en/docs/http/ngx_http_stub_status_module.html).  Example metrics:
+Inspeqtor can monitor the output of nginx's [http_stub_status module](http://nginx.org/en/docs/http/ngx_http_stub_status_module.html).  Example metrics:
 
 - Active_connections - current number of active client connections including Waiting connections.
 - accepts - total number of accepted client connections.
