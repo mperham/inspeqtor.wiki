@@ -1,4 +1,4 @@
-Inspeqtor supports monitoring daemon-specific metrics.
+Inspeqtor supports monitoring metrics for popular bits of application infrastructure.
 
 # Supported Daemons
 
