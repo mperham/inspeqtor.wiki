@@ -31,7 +31,7 @@ check service sidekiq with owner mike
   if memory(rss) > 1g then alert
 ```
 
-You can even route alerts for a specific rule, overriding the service owner.  "mike" owns the database but he knows that the analytics team is constantly running inefficient SQL queries and pegging the CPU so they should be notified, not him.
+You can even route alerts for a specific rule, overriding the host/service owner.  "mike" owns the database but he knows that the analytics team is constantly running inefficient SQL queries and pegging the CPU so they should be notified, not him.
 
 ```
 check service mysql with owner mike
