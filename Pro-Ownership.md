@@ -35,5 +35,6 @@ You can even route alerts for a specific rule, overriding the host/service owner
 
 ```
 check service mysql with owner mike
-  if cpu(user) > 90% then alert analytics
+  # alert analytics if they peg a CPU for more than a minute
+  if cpu(user) > 95% for 4 cycles then alert analytics
 ```
