@@ -29,7 +29,7 @@ check service memcached [with hostname localhost, port 11211]
 
 # mysql
 
-Inspeqtor can monitor about 250 of the metrics output by mysql's `show status` command, e.g.:
+Inspeqtor can monitor about 50 of the metrics output by mysql's `show status` command, e.g.:
 
 - Max_used_connections - The max number of connections that have been in use simultaneously since the server started.
 - Open_files - the number of files mysql has open currently
