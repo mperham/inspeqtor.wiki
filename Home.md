@@ -5,6 +5,7 @@ Read more about various topics:
 * [[Installation]]
 * [[Design]]
 * [Configuration](Global-Configuration)
+* [[Daemon Specific Metrics]]
 * [[Deployments]]
 * [[Commands]]
 * Why not [X](Other-Solutions)?
@@ -15,7 +16,6 @@ Inspeqtor Pro is a commercial upgrade to Inspeqtor which has more features, supp
 
 Features
 
-* [[Pro Daemon Specific Metrics]]
 * [[Pro Channels]]
 * [[Pro Ownership]]
 * [[Pro Initd]]
