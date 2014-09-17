@@ -17,21 +17,21 @@ send alerts to analytics via gmail with
 
 ## INQ
 
-You can mark the host as owned by another team (perhaps an IT team).  All host alerts will go to "sysadmins":
+You can mark the host as owned by another team, perhaps your company's sysadmin team.  All host alerts will go to "sysadmins":
 
 ```
 check host with owner sysadmins
   if ...
 ```
 
-Of course you can mark a service as owned.  Here "mike" will get all alerts for the "sidekiq" service:
+Of course you can mark a service as owned too.  Here "mike" will get all alerts for the "sidekiq" service:
 
 ```
 check service sidekiq with owner mike
   if memory(rss) > 1g then alert
 ```
 
-You can even route a specific rule, overriding the service owner.  "mike" owns the database but he knows that the analytics team is constantly running inefficient SQL queries and pegging the CPU so they should be notified, not him.
+You can even route alerts for a specific rule, overriding the service owner.  "mike" owns the database but he knows that the analytics team is constantly running inefficient SQL queries and pegging the CPU so they should be notified, not him.
 
 ```
 check service mysql with owner mike
