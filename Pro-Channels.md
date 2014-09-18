@@ -3,6 +3,7 @@ In Inspeqtor you send alerts via a "channel", e.g. `send alerts via <channel>`. 
 * [Slack](#slack)
 * [Campfire](#campfire)
 * [HipChat](#hipchat)
+* [Flowdock](#flowdock)
 
 # Slack
 
@@ -84,6 +85,32 @@ send alerts
   via hipchat with room $ROOMID, token $TOKEN
 ```
 
+# Flowdock
+
+Configure Inspeqtor Pro to send some or all alerts to your org's [Flowdock](https://www.flowdock.com/) chat room:
+
+1. Find the Flow API token for your Flow by going to Settings > Inbox Settings.  Note the token.
+3. Add an entry to your `/etc/inspeqtor/inspeqtor.conf` for the integration:
+
+```
+send alerts to ops_flow
+  via flowdock with token $TOKEN
+```
+
+and then give it ownership or send specific alerts to it:
+
+```
+check service memcached with owner ops_flow
+  if memory(rss) > 100m then alert ops_flow, restart
+```
+
+Or even make all alerts go to HipChat by default:
+
+```
+send alerts
+  via flowdock with token $TOKEN
+```
+
 # Want Another?
 
-Customers can request support for other services.  What services do you use to collaborate?  FlowDock?  IRC?  Another?
+Open an issue to request support for other services.
