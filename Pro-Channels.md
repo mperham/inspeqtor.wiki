@@ -25,6 +25,32 @@ send alerts
   via slack with team $TEAMNAME, token $TOKEN
 ```
 
+# Campfire
+
+Configure Inspeqtor Pro to send some or all alerts to your org's [Campfire](https://www.campfirenow.com/) chat room:
+
+1. Note your team name and Room ID in your campfire URL: `https://$TEAMNAME.campfirenow.com/room/$ROOMID`.
+2. Go to the "My Info" page for the user you want Inspeqtor to use to speak in the room and note that user's API authentication token.
+2. Add an entry to your `/etc/inspeqtor/inspeqtor.conf` for the integration:
+
+```
+send alerts to campfire_room
+  via campfire with team $TEAMNAME, room $ROOMID, token $TOKEN
+```
+
+and then send specific alerts to it:
+
+```
+if memory(rss) > 100m then alert campfire_room, restart
+```
+
+Or even make all alerts go to Campfire by default:
+
+```
+send alerts
+  via campfire with team $TEAMNAME, room $ROOMID, token $TOKEN
+```
+
 # Want Another?
 
 Customers can request support for other services.  What services do you use to collaborate?  HipChat?  FlowDock?  Campfire?  IRC?  Another?
