@@ -53,6 +53,33 @@ send alerts
   via campfire with team $TEAMNAME, room $ROOMID, token $TOKEN
 ```
 
+# HipChat
+
+Configure Inspeqtor Pro to send some or all alerts to your org's [HipChat](https://www.hipchat.com/) chat room:
+
+1. Note your Room ID by going to your Room's Chat History and look at the URL: `https://YOURORG.hipchat.com/history/room/$ROOMID`.
+2. Create a Notification token for Inspeqtor using the v1 API page `https://YOURORG.hipchat.com/admin/api`.  Note the token.
+3. Add an entry to your `/etc/inspeqtor/inspeqtor.conf` for the integration:
+
+```
+send alerts to ops_room
+  via hipchat with room $ROOMID, token $TOKEN
+```
+
+and then give it ownership or send specific alerts to it:
+
+```
+check service memcached with owner ops_room
+  if memory(rss) > 100m then alert ops_room, restart
+```
+
+Or even make all alerts go to HipChat by default:
+
+```
+send alerts
+  via hipchat with room $ROOMID, token $TOKEN
+```
+
 # Want Another?
 
-Customers can request support for other services.  What services do you use to collaborate?  HipChat?  FlowDock?  IRC?  Another?
+Customers can request support for other services.  What services do you use to collaborate?  FlowDock?  IRC?  Another?
