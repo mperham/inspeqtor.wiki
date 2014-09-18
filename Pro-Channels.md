@@ -1,5 +1,9 @@
 In Inspeqtor you send alerts via a "channel", e.g. `send alerts via <channel>`.  Inspeqtor only supports email as a channel.  Inspeqtor Pro adds support for other channels besides email.
 
+* [Slack](#slack)
+* [Campfire](#campfire)
+* [HipChat](#hipchat)
+
 # Slack
 
 Configure Inspeqtor Pro to send some or all alerts to your org's [Slack](http://slack.com/) chat room:
