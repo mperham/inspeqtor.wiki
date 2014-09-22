@@ -7,14 +7,14 @@ curl https://packagecloud.io/install/repositories/contribsys/inspeqtor/script.de
 sudo apt-get install inspeqtor
 ```
 
-## CentOS 6 and 7
+## CentOS 6.5 and 7
 
 ```
 curl https://packagecloud.io/install/repositories/contribsys/inspeqtor/script.rpm | sudo bash
 sudo yum install inspeqtor
 ```
 
-Inspeqtor requires a 64-bit install of Linux 3.0+.  I test Inspeqtor on CentOS 7 and Ubuntu 14.04 LTS servers.  Inspeqtor binaries are available via [packagecloud.io](https://packagecloud.io/contribsys/inspeqtor).  Many thanks to them for running a great, free service for Open Source projects!
+Inspeqtor requires a 64-bit install of Linux 3.0+.  I test Inspeqtor on CentOS 6.5 (rpm/upstart), CentOS 7 (rpm/systemd) and Ubuntu 14.04 LTS (deb/upstart) servers.  Inspeqtor binaries are available via [packagecloud.io](https://packagecloud.io/contribsys/inspeqtor).  Many thanks to them for running a great, free service for Open Source projects!
 
 **Note**: the packages are not distro-specific since they contain a standalone binary.  You can install the .deb on any Debian system, as long as it uses Upstart or Systemd as its init system.  Same with the .rpm and any Redhat-based system.
 
