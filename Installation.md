@@ -1,5 +1,7 @@
 ## Ubuntu 12.04 and 14.04
 
+(really any Debian system using Upstart)
+
 ```
 curl https://packagecloud.io/install/repositories/contribsys/inspeqtor/script.deb | sudo bash
 sudo apt-get install inspeqtor
