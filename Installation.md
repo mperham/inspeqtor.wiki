@@ -20,7 +20,7 @@ Inspeqtor requires a 64-bit install of Linux 3.0+ (CentOS 6.5's pre-3.0 kernel i
 
 To start or stop Inspeqtor:
 
-### CentOS 6 / Ubuntu with Upstart
+### CentOS 6.5 / Ubuntu with Upstart
 
 ```
 start inspeqtor
