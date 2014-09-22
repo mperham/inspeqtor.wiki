@@ -42,3 +42,7 @@ The first and the last entries are real filesystems so Inspeqtor would have two 
 * cpu(total_system)
 
 Have ideas for other metrics to track?  Open an issue with your use case.
+
+### Daemon-Specific
+
+See [[Daemon-Specific Metrics]] for the metrics you can monitor for each supported type of daemon.
