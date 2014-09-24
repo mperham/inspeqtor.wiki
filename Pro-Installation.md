@@ -21,6 +21,8 @@ apt-get install inspeqtor-pro
 initctl restart inspeqtor
 ```
 
+NB: The Inspeqtor Pro binaries are actually not distro-specific.  If you are running Debian with Upstart, you can install Inspeqtor Pro by pretending to be `ubuntu trusty` in the deb line.
+
 # Redhat / Fedora / CentOS
 
 RPM support is not ready yet.  Coming soon.
