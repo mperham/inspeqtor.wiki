@@ -10,8 +10,8 @@ Inspeqtor is your application infrastructure monitor.  You write very simple rul
 Read more about various topics:
 
 * [[Installation]]
-* [Global Configuration]
-* [INQ Configuration]
+* [[Global Configuration]]
+* [[INQ Configuration]]
 * [[Daemon Specific Metrics]]
 * [[Deployments]]
 * [[Commands]]
