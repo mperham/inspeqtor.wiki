@@ -31,10 +31,10 @@ check service memcached [with hostname localhost, port 11211]
 
 Inspeqtor can monitor about 50 of the metrics output by mysql's `show status` command, e.g.:
 
-- Max_used_connections - The max number of connections that have been in use simultaneously since the server started.
-- Open_files - the number of files mysql has open currently
+- Seconds_Behind_Master - if this mysql instance is a slave, this will monitor replication lag
 - Slow_queries - the number of slow queries executed by the server
 - Queries - the number of queries performed during the last cycle
+- Max_used_connections - The max number of connections that have been in use simultaneously since the server started.
 
 Determining the threshold for each metric is up to you, there's no "right" value for everyone.
 
