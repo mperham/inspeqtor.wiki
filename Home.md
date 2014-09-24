@@ -21,5 +21,3 @@ Features
 * [[Pro Initd]]
 * [[Pro Support]]
 * [How to Install](Pro-Installation)
-
-Features which help team collaboration or aren't considered "best practice" go into Inspeqtor Pro.  I want Inspeqtor to be useful to individuals and Inspeqtor Pro to be useful to engineering teams.
