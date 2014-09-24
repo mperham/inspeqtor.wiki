@@ -4,7 +4,7 @@ Follow the directions below for your platform to install Inspeqtor Pro.
 
 # Ubuntu 12.04 / 14.04 LTS
 
-Run these commands so you can install Inspeqtor Pro DEBs.  Be sure to replace USER:PWD with the values in your welcome email.
+Run these commands so you can install Inspeqtor Pro DEBs.  Be sure to replace PROSOURCE with the value in your welcome email.
 
 ```
 sudo su # become root
