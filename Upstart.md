@@ -4,24 +4,7 @@ Using upstart to manage your service isn't hard.  You'll create a file `/etc/ini
 
 ## Inspeqtor
 
-Inspeqtor's own Upstart integration in `/etc/init/inspeqtor.conf` is pretty simple:
-
-```
-# start Inspeqtor when the machine boots and local disks have been mounted
-start on local-filesystems
-# stop Inspeqtor when shutting down the machine
-stop on runlevel [016]
-
-# if Inspeqtor does not exit cleanly (i.e. via initctl stop inspeqtor), respawn it
-respawn
-
-# limit Upstart to 5 restarts within 5 seconds
-# this is useful if your daemon crashes on startup
-respawn limit 5 5
-
-# run inspeqtor with this command
-exec /usr/bin/inspeqtor -c /etc/inspeqtor -s /var/run/inspeqtor.sock
-```
+Inspeqtor's own Upstart integration in [`/etc/init/inspeqtor.conf`](https://github.com/mperham/inspeqtor/blob/master/packaging/root/usr/share/inspeqtor/init/inspeqtor.conf) is pretty simple.
 
 ## Sidekiq
 
