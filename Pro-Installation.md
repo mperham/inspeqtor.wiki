@@ -23,25 +23,7 @@ initctl restart inspeqtor
 
 # Redhat / Fedora / CentOS
 
-Place this file in `/etc/yum.repos.d/inspeqtor-pro.repo` so you can install Inspeqtor Pro RPMs.  Be sure to replace USER:PWD with the values in your welcome email.
-
-```
-[inspeqtor-pro]
-name=Contributed Systems Inspeqtor Pro repo
-baseurl=https://USER:PWD@dl.contribsys.com/inspeqtor-pro/yum
-enabled=1
-gpgcheck=1
-gpgkey=https://dl.contribsys.com/gpg.key
-```
-
-Install the package!
-
-```
-yum install inspeqtor-pro
-# place your license file in /etc/inspeqtor/license.bin
-# restart inspeqtor to run the new Inspeqtor Pro binary
-initctl restart inspeqtor || systemctl restart inspeqtor
-```
+RPM support is not ready yet.  Coming soon.
 
 # Phone Home
 
