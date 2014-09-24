@@ -2,14 +2,16 @@ Follow the directions below for your platform to install Inspeqtor Pro.
 
 **Inspeqtor Pro will not start without the license file you receive in email.**
 
-# Ubuntu / Debian
+# Ubuntu 12.04 / 14.04 LTS
 
 Run these commands so you can install Inspeqtor Pro DEBs.  Be sure to replace USER:PWD with the values in your welcome email.
 
 ```
 sudo su # become root
 
-echo "deb https://USER:PWD@dl.contribsys.com/inspeqtor-pro/apt all non-free" | tee /etc/apt/sources.list.d/inspeqtor-pro.list
+export PROSOURCE="REPLACE THIS LINE WITH VALUE IN YOUR WELCOME EMAIL"
+
+echo "deb $PROSOURCE/inspeqtor-pro/apt ubuntu $(lsb_release -cs)" | tee /etc/apt/sources.list.d/inspeqtor-pro.list
 wget -O /etc/apt/trusted.gpg.d/contribsys.gpg https://dl.contribsys.com/pubring.gpg
 apt-get install -y apt-transport-https
 apt-get update
