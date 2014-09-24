@@ -6,47 +6,8 @@ Systemd manages **units**; one type of unit is a service which is what we care a
 
 # Simple Example
 
-Inspeqtor's service unit file in `/usr/lib/systemd/system/inspeqtor.service` is straightforward to understand:
+Inspeqtor's service unit file in [`/usr/lib/systemd/system/inspeqtor.service`](https://github.com/mperham/inspeqtor/blob/master/packaging/root/usr/share/inspeqtor/systemd/inspeqtor.service) is straightforward to understand.
 
-```
-[Unit]
-# don't start until the network and logging subsystems are available
-After=syslog.target network.target
-
-# For more info, see:
-# http://0pointer.de/public/systemd-man/systemd.service.html
-# http://0pointer.de/public/systemd-man/systemd.exec.html
-[Service]
-Type=simple
-ExecStart=/usr/bin/inspeqtor -c /etc/inspeqtor -s /var/run/inspeqtor.sock
-# allow `systemctl reload inspeqtor`
-ExecReload=/bin/kill -HUP $MAINPID
-# Inspeqtor logs to STDOUT, route that output to the system's syslog daemon
-StandardOutput=syslog
-StandardError=syslog
-SyslogIdentifier=inspeqtor
-# need to set these if you want systemd to restart the service if it crashes!
-RestartSec=1
-Restart=on-failure
-
-[Install]
-WantedBy=multi-user.target
-```
-
-## Installation
-
-When installed, Inspeqtor runs the following commands:
-
-```
-# pull in the latest unit files
-systemctl daemon-reload
-
-# ensure the symlink is created in /etc/systemd
-systemctl enable inspeqtor
-
-# start or restart inspeqtor as necessary
-systemctl restart inspeqtor
-```
 
 # More Examples
 
