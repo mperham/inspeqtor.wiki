@@ -1,4 +1,4 @@
-Inspeqtor is your application infrastructure monitor.  You write very simple rules about the daemons in your application, inspeqtor monitors key metrics and alerts you if something is wrong.
+Inspeqtor monitors your application infrastructure.  You write very simple rules about the daemons in your application, inspeqtor monitors those metrics and alerts you if something is wrong.
 
 ## Getting Started
 
