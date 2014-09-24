@@ -6,7 +6,7 @@ Inspeqtor is heavily influenced by monit but is **designed for application engin
 
 * Does not understand the concept of a "deploy" where things are changing so it sends a lot of email for normal changes, leading to alert fatigue
 * Running several operations in a row can arbitrarily fail: `monit: action failed -- Other action already in progress -- please try again later`
-* Overly complex: lots of unnecessary features which aren't useful
+* Overly complex: lots of unnecessary features which aren't useful for application engineers
 
 ## Collectd
 
