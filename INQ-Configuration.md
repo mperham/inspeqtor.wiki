@@ -16,7 +16,7 @@ check service memcached
 ```
 
 * NAME must be the exact name of the service as controlled by your init system.
-* METRIC will be one of the metrics listed on the [[Metrics]] page.
+* METRIC will be one of the metrics listed on the [[Metrics]] or [[Daemon Specific Metrics]] pages.
 * OP must be > or <.
 * THRESHOLD is a raw number, percent or suffixed with k, m, g, t, or p
 * COUNT means the rule won't trigger actions unless it fails multiple cycles in a row
