@@ -1,5 +1,12 @@
 Inspeqtor is your application infrastructure monitor.  You write very simple rules about the daemons in your application, inspeqtor monitors key metrics and alerts you if something is wrong.
 
+## Getting Started
+
+1. [Install](Installation) it.
+2. Edit your alert settings in [[Global Configuration]]
+3. Add service rules to [[INQ Configuration]]
+4. [Restart](Installation#control) it!
+
 Read more about various topics:
 
 * [[Installation]]
