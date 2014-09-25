@@ -1,6 +1,6 @@
 Support for Inspeqtor is only done through GitHub issues.  A community is best served when its discussions are public and indexed so that others can search and learn from the past.
 
-Inspeqtor Pro customers may email to support&#64;contribsys.com for priority support.
+Inspeqtor Pro customers may email support&#64;contribsys.com for priority support.
 
 ## Priority Support
 
