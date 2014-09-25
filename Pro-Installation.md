@@ -29,7 +29,7 @@ RPM support is not ready yet.  Coming soon.
 
 # Phone Home
 
-Inspeqtor Pro "phones home" once per day to give me a rough idea of host count in use.  If you don't want this behavior, you can purchase the site license option as machines running with a site license do not phone home.
+Inspeqtor Pro pings my server once per day to give me a rough idea of host count in use.  If you don't want this behavior, you can purchase the unlimited use license option as machines running with an unlimited use license do not phone home.
 
 # Uninstall
 
