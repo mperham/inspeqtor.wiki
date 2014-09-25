@@ -1,4 +1,4 @@
-Support for Inspeqtor is only done through GitHub issues.  A community is best served when its discussions are public and indexed so that others can search and learn from the past.
+Support for Inspeqtor is only done through GitHub issues and the StackOverflow "inspeqtor" tag.  A community is best served when its discussions are public and indexed so that others can search and learn from the past.
 
 Inspeqtor Pro customers may email support&#64;contribsys.com for priority support.
 
