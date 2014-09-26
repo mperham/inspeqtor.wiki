@@ -12,5 +12,5 @@ Run a command via `inspeqtorctl <command>`.
 ```
 inspeqtorctl status
 inspeqtorctl show mysql memory(rss)
-inspeqtorctl show host cpu
+inspeqtorctl show host load(1)
 ```
