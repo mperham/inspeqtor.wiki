@@ -11,6 +11,6 @@ Run a command via `inspeqtorctl <command>`.
 
 ```
 inspeqtorctl status
-inspeqtorctl spark mysql memory(rss)
-inspeqtorctl spark host cpu
+inspeqtorctl show mysql memory(rss)
+inspeqtorctl show host cpu
 ```
