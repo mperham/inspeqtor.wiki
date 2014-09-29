@@ -27,7 +27,7 @@ The same rule in Inspeqtor:
 
 ```
 check host
-  if cpu(idle) < 10% then alert
+  if cpu:idle < 10% then alert
 ```
 
 I hope Inspeqtor's rules are simple to configure and easy to read by comparison.
