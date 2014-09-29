@@ -8,7 +8,7 @@ If you have a service named `apache2` in /etc/init.d and it exposes a PID file i
 
 ```
 check service apache2
-  if memory(rss) > 500m then alert
+  if memory:rss > 500m then alert
 ```
 
 ## PID Files, slightly less easy
@@ -17,7 +17,7 @@ If you have a service named `website` in /etc/init.d and it exposes a PID file i
 
 ```
 check service website with pidfile /opt/website/shared/tmp/pids/unicorn.pid
-  if memory(rss) > 500m then alert
+  if memory:rss > 500m then alert
 ```
 
 ## Caveats
