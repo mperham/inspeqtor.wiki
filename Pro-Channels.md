@@ -21,7 +21,7 @@ and then make it the owner or send specific alerts to it:
 
 ```
 check service memcached with owner slack_room
-  if memory(rss) > 100m then alert, restart
+  if memory:rss > 100m then alert, restart
 ```
 
 Or even make all alerts go to Slack by default:
