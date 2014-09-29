@@ -41,6 +41,8 @@ The first and the last entries are real filesystems so Inspeqtor would have two 
 * cpu:total_user
 * cpu:total_system
 
+The total_* metrics include CPU usage by all children.  This is useful for forking servers like Apache or Unicorn where you want to check child CPU usage, not that of the parent coordinator process.
+
 Have ideas for other metrics to track?  Open an issue with your use case.
 
 ### Daemon-Specific
