@@ -3,21 +3,21 @@ Inspeqtor collects two types of metrics:
 * overall host-based metrics for the machine
 * per-process metrics for each service being monitored
 
-Metrics are named like `memory(rss)` where memory is the **family** and rss is the metric within that family.
+Metrics are named like `memory:rss` where memory is the **family** and rss is the metric within that family.
 
 ## Metrics
 
 ### Host-wide
 
-* load(1)
-* load(5)
-* load(15)
+* load:1
+* load:5
+* load:15
 * swap
-* cpu(user)
-* cpu(system)
-* cpu(steal)
-* cpu(iowait)
-* disk($MOUNTPOINT)
+* cpu:user
+* cpu:system
+* cpu:steal
+* cpu:iowait
+* disk:$MOUNTPOINT
 
 disk is a special "dynamic" metric, one for each entry in `df` with a real device:
 
@@ -31,15 +31,15 @@ none              204120     176    203944   1% /run
 /dev/xvdc        8029632 2296928   5405028  30% /old
 ```
 
-The first and the last entries are real filesystems so Inspeqtor would have two disk metrics: `disk(/)` and `disk(/old)`.
+The first and the last entries are real filesystems so Inspeqtor would have two disk metrics: `disk:/` and `disk:/old`.
 
 ### Per-process
 
-* memory(rss)
-* cpu(user)
-* cpu(system)
-* cpu(total_user)
-* cpu(total_system)
+* memory:rss
+* cpu:user
+* cpu:system
+* cpu:total_user
+* cpu:total_system
 
 Have ideas for other metrics to track?  Open an issue with your use case.
 
