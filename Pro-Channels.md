@@ -48,7 +48,7 @@ and then give it ownership or send specific alerts to it:
 
 ```
 check service memcached with owner ops_campfire
-  if memory(rss) > 100m then alert ops_campfire, restart
+  if memory:rss > 100m then alert ops_campfire, restart
 ```
 
 Or even make all alerts go to Campfire by default:
@@ -75,7 +75,7 @@ and then give it ownership or send specific alerts to it:
 
 ```
 check service memcached with owner ops_room
-  if memory(rss) > 100m then alert ops_room, restart
+  if memory:rss > 100m then alert ops_room, restart
 ```
 
 Or even make all alerts go to HipChat by default:
@@ -101,7 +101,7 @@ and then give it ownership or send specific alerts to it:
 
 ```
 check service memcached with owner ops_flow
-  if memory(rss) > 100m then alert ops_flow, restart
+  if memory:rss > 100m then alert ops_flow, restart
 ```
 
 Or even make all alerts go to HipChat by default:
