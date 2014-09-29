@@ -28,7 +28,7 @@ Of course you can mark a service as owned too.  Here "mike" will get all alerts 
 
 ```
 check service sidekiq with owner mike
-  if memory(rss) > 1g then alert
+  if memory:rss > 1g then alert
 ```
 
 You can even route alerts for a specific rule, overriding the host/service owner.  "mike" owns the database but he knows that the analytics team is constantly running inefficient SQL queries and pegging the CPU so they should be notified, not him.
@@ -36,5 +36,5 @@ You can even route alerts for a specific rule, overriding the host/service owner
 ```
 check service mysql with owner mike
   # alert analytics if they peg a CPU for more than a minute
-  if cpu(user) > 95% for 4 cycles then alert analytics
+  if cpu:user > 95% for 4 cycles then alert analytics
 ```
