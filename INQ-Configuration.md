@@ -11,8 +11,8 @@ Here's an example:
 
 ```
 check service memcached
-  if memory(rss) > 1200m for 4 cycles then alert
-  if cpu(user) > 40% for 2 cycles then restart
+  if memory:rss > 1200m for 4 cycles then alert
+  if cpu:user > 40% for 2 cycles then restart
 ```
 
 * NAME must be the exact name of the service as controlled by your init system.
