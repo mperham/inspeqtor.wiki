@@ -25,8 +25,8 @@ Determining the threshold for each metric is up to you, there's no "right" value
 
 ```
 check service memcached [with hostname localhost, port 11211]
-  if memory(rss) > 1g then alert
-  if memcached(curr_connections) > 200 then alert
+  if memory:rss > 1g then alert
+  if memcached:curr_connections > 200 then alert
 ```
 
 # mysql
@@ -42,9 +42,9 @@ Determining the threshold for each metric is up to you, there's no "right" value
 
 ```
 check service percona-server [with hostname localhost, port 3306, username root, password <none>, socket /tmp/mysql.sock]
-  if memory(rss) > 1g then alert
-  if mysql(Queries) > 200 then alert
-  if mysql(Seconds_Behind_Master) > 30 then alert
+  if memory:rss > 1g then alert
+  if mysql:Queries > 200 then alert
+  if mysql:Seconds_Behind_Master > 30 then alert
 ```
 
 ## Replication
@@ -65,8 +65,8 @@ Determining the threshold for each metric is up to you, there's no "right" value
 
 ```
 check service redis-6379 [with hostname localhost, password <none>, port 6379, socket <none>]
-  if memory(rss) > 1g then alert
-  if redis(instantaneous_ops_per_sec) > 1000 then alert
+  if memory:rss > 1g then alert
+  if redis:instantaneous_ops_per_sec > 1000 then alert
 ```
 
 # Nginx
@@ -86,9 +86,9 @@ Inspeqtor can monitor the output of nginx's [http_stub_status module](http://ngi
 
 ```
 check service nginx [with hostname localhost, port 8080, endpoint /status]
-  if memory(rss) > 1g then alert
-  if nginx(Active_connections) > 500 then alert
-  if nginx(requests) > 1000 then alert
+  if memory:rss > 1g then alert
+  if nginx:Active_connections > 500 then alert
+  if nginx:requests > 1000 then alert
 ```
 
 Note this configuration says the status page can be found at `http://localhost:8080/status`.
