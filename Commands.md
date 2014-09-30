@@ -5,6 +5,7 @@
 - **status** - prints out a summary of all tracked metrics and their current status
 ![status](http://www.mikeperham.com/wp-content/uploads/2014/09/Screen-Shot-2014-09-29-at-10.15.39.png)
 - **show ["host"|servicename] metricname** - prints out a sparkline graph of the metric data in your terminal
+![show](http://www.mikeperham.com/wp-content/uploads/2014/09/Screen-Shot-2014-09-26-at-10.39.09.png)
 
 Run a command via `inspeqtorctl <command>`.
 
