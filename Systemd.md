@@ -2,6 +2,27 @@ Systemd is the init system that all major Linux distributions will be using in t
 
 # Overview
 
+Basic commands:
+
+```
+systemctl -t service
+
+# working with foo.service, you can leave off the ".service"
+systemctl start foo
+systemctl restart foo
+systemctl stop foo
+systemctl status foo
+```
+
+You can enable and disable a service if you need to for some reason.  Disabled services won't start on reboot.
+
+```
+systemctl enable foo
+systemctl disable foo
+```
+
+# Details
+
 Systemd manages **units**; one type of unit is a service which is what we care about.  Unit files go in `/usr/lib/systemd/system`.  When you _enable_ a service, systemd will create a symlink in `/etc/systemd/system/multi-user.target.wants`.  This is a complicated way of saying "when the machine boots normally, start my service".  Everything in this multi-user.target.wants directory is started on normal bootup.
 
 # Simple Example
