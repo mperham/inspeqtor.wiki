@@ -43,7 +43,7 @@ Inspeqtor can monitor about 50 of the metrics output by mysql's `show status` co
 Determining the threshold for each metric is up to you, there's no "right" value for everyone.
 
 ```
-check service percona-server [with hostname localhost, port 3306, username root, password <none>, socket /tmp/mysql.sock]
+check service percona-server with hostname localhost, port 3306, username root, socket /tmp/mysql.sock
   if memory:rss > 1g then alert
   if mysql:Queries > 200 then alert
   if mysql:Seconds_Behind_Master > 30 then alert
