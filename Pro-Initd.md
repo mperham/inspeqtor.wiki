@@ -1,6 +1,6 @@
-Inspeqtor is opinionated software and tries to guide you to build better, more reliable applications.  Because of this, Inspeqtor does not support the legacy /etc/init.d system as it's an inconsistent relic of the 1980s that should not be used anymore: no sane developer should need 100 line bash scripts and PID files to track and manage services.  However I understand that many people have legacy systems still using init.d or haven't taken the time to learn the more modern alternatives.
+Inspeqtor is opinionated software and tries to guide you to build better, more reliable applications.  Because of this, Inspeqtor does not support the legacy /etc/init.d system as it's an inconsistent relic of the 1980s that should not be used anymore: no sane developer should need 100 line bash scripts and PID files to track and manage services.
 
-Inspeqtor Pro does support init.d services.  For this we need a PID file.
+I have documentation on [[Upstart]] and [[Systemd]] if you want to learn how to control your services with a more modern init system.  However many people have legacy systems still using init.d.  Inspeqtor Pro does support init.d-based services.  For this we need a PID file.
 
 ## PID Files, easy
 
