@@ -5,6 +5,7 @@ Systemd is the init system that all major Linux distributions will be using in t
 Basic commands:
 
 ```
+# list all services
 systemctl -t service
 
 # working with foo.service, you can leave off the ".service"
