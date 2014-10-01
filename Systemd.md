@@ -28,9 +28,12 @@ Systemd manages **units**; one type of unit is a service which is what we care a
 
 # Simple Example
 
-Inspeqtor's service unit file in [`/usr/lib/systemd/system/inspeqtor.service`](https://github.com/mperham/inspeqtor/blob/master/packaging/root/usr/share/inspeqtor/systemd/inspeqtor.service) is straightforward to understand.
+Inspeqtor's service unit file in [`/usr/lib/systemd/system/inspeqtor.service`](https://github.com/mperham/inspeqtor/blob/master/packaging/root/usr/share/inspeqtor/systemd/inspeqtor.service) is well-commented and hopefully straight-forward to understand.
 
 
 # More Examples
 
-See your own system's `/usr/lib/systemd/system` directory for more examples.
+See your own system's `/usr/lib/systemd/system` directory for more examples.  I found the following two systemd man pages to be **incredibly** helpful:
+
+[[http://0pointer.de/public/systemd-man/systemd.service.html]]
+[[http://0pointer.de/public/systemd-man/systemd.exec.html]]
