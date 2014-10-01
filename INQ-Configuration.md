@@ -1,5 +1,7 @@
 ## Services
 
+Inspeqtor only understands services that are controlled by [[Upstart]], [[Systemd]], runit or launchctl (Mac OS X).  If you have init.d-based services, you're using the legacy sysvinit from decades ago.  Build more reliable applications by learning a modern init system!  Down with PID files!
+
 An .inq file in `/etc/inspeqtor/conf.d/$NAME.inq` corresponds to a service you want to monitor and the set of rules to be verified during each cycle.  The generic format:
 
 ```
