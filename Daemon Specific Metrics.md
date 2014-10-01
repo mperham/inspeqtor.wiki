@@ -24,7 +24,7 @@ Inspeqtor can monitor any metric output by memcached's `stats` command, e.g.:
 Determining the threshold for each metric is up to you, there's no "right" value for everyone.
 
 ```
-check service memcached [with hostname localhost, port 11211]
+check service memcached with hostname localhost, port 11211
   if memory:rss > 1g then alert
   if memcached:curr_connections > 200 then alert
 ```
@@ -64,7 +64,7 @@ Inspeqtor can monitor most of the metrics output by `redis-cli info`, e.g.:
 Determining the threshold for each metric is up to you, there's no "right" value for everyone.
 
 ```
-check service redis-6379 [with hostname localhost, password <none>, port 6379, socket <none>]
+check service redis-6379 with hostname localhost, port 6379
   if memory:rss > 1g then alert
   if redis:instantaneous_ops_per_sec > 1000 then alert
 ```
@@ -85,7 +85,7 @@ Inspeqtor can monitor the output of nginx's [http_stub_status module](http://ngi
 (Please note the inconsistent casing in the metric names when writing your rules)  Determining the threshold for each rule is up to you, there's no "right" value for everyone.
 
 ```
-check service nginx [with hostname localhost, port 8080, endpoint /status]
+check service nginx with hostname localhost, port 8080, endpoint /status
   if memory:rss > 1g then alert
   if nginx:Active_connections > 500 then alert
   if nginx:requests > 1000 then alert
