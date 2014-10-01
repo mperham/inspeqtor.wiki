@@ -86,7 +86,7 @@ Inspeqtor can monitor the output of nginx's [http_stub_status module](http://ngi
 
 ```
 check service nginx with hostname localhost, port 8080, endpoint /status
-  if memory:rss > 1g then alert
+  if memory:rss > 100m then alert
   if nginx:Active_connections > 500 then alert
   if nginx:requests > 1000 then alert
 ```
