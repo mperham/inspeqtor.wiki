@@ -23,9 +23,9 @@ To start or stop Inspeqtor:
 ### CentOS 6.5 / Ubuntu with Upstart
 
 ```
-start inspeqtor
-stop inspeqtor
-restart inspeqtor
+initctl start inspeqtor
+initctl stop inspeqtor
+initctl restart inspeqtor
 ```
 
 Inspeqtor logs to stdout.  It's up to the operating system and init system to send that output somewhere.  In Ubuntu 14.04 LTS, Inspeqtor's log output goes to `/var/log/upstart/inspeqtor.log`.
