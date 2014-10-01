@@ -36,3 +36,7 @@ exec /bin/bash <<EOT
 EOT
 end script
 ```
+
+## More?
+
+The [Upstart Cookbook](http://upstart.ubuntu.com/cookbook/) is the canonical source of documentation on Upstart.  Take a look at the .conf files in /etc/init for other examples.
