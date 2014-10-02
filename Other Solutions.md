@@ -32,6 +32,6 @@ check host
 
 I hope Inspeqtor's rules are simple to configure and easy to read by comparison.
 
-## God, Bluepill, Supervisord
+## God, Bluepill, Eye, Supervisord
 
 All of these tools require a Ruby or Python stack.  This adds complexity and more moving parts which can fail.  Inspeqtor is a single, standalone binary.
