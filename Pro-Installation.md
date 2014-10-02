@@ -2,7 +2,7 @@ Follow the directions below for your platform to install Inspeqtor Pro.
 
 **Inspeqtor Pro will not start without the license file you receive in email.**
 
-# Ubuntu 12.04 / 14.04 LTS
+# Ubuntu 12.04 / 14.04 LTS / Debian
 
 Run these commands so you can install Inspeqtor Pro DEBs.  Be sure to replace PROSOURCE with the value in your welcome email.
 
@@ -25,7 +25,7 @@ NB: The Inspeqtor Pro DEB packages are not distro-specific.  If you are running 
 
 # Redhat / Fedora / CentOS
 
-RPM support is not ready yet.  Coming soon.
+RPM support is not ready yet.  Coming soon.  Open an issue and yell at me.
 
 # Phone Home
 
