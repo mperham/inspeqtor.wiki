@@ -1,4 +1,4 @@
-Applications often run dozens of recurring jobs (aka cron jobs) for batch processing.  Do you know if your jobs are running successfully or possibly exiting silently with an error?
+Applications often run dozens of recurring jobs (aka cron jobs) for batch processing.  Do you know if your jobs are running successfully or possibly exiting silently with an error?  As you deploy new changes, code can break and jobs start to silently fail...
 
 Inspeqtor will verify that a recurring job has run within a given time period.  If it does not get a job notification, Inspeqtor will send an alert.
 
