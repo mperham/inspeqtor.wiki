@@ -26,6 +26,6 @@ Features
 
 * [[Pro Channels]]
 * [[Pro Ownership]]
-* [[Pro Initd]]
+* [[Pro Cron Verification]]
 * [[Pro Support]]
 * [How to Install](Pro-Installation)
