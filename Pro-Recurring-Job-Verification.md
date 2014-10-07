@@ -1,6 +1,6 @@
 Applications often run dozens of recurring jobs (aka cron jobs) for batch processing.  Do you know if your jobs are running successfully or possibly exiting silently with an error?  As you deploy new changes, code can break and jobs start to silently fail...
 
-Inspeqtor will verify that a recurring job has run within a given time period.  If it does not get a job notification, Inspeqtor will send an alert.
+Inspeqtor Pro will verify that a recurring job has run within a given time period.  If it does not get a job notification, Inspeqtor Pro will send an alert.
 
 ## Configuration
 
@@ -23,4 +23,4 @@ You just need to give the job a name and the recurring time window in which it w
 
 ## Notification
 
-To notify Inspeqtor that a recurring job ran, run `inspeqtorctl job <name>` as the last step in the job.  This will reset the countdown timer for that job and prevent an alert.
+To notify Inspeqtor Pro that a recurring job ran, run `inspeqtorctl job <name>` as the last step in the job.  This will reset the countdown timer for that job and prevent an alert.
