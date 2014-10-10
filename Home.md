@@ -26,6 +26,6 @@ Features
 
 * [[Pro Channels]]
 * [[Pro Ownership]]
-* [[Pro Recurring Job Verification]] (in progress)
+* [[Pro Recurring Jobs]] (in progress)
 * [[Pro Support]]
 * [How to Install](Pro-Installation)
