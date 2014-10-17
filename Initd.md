@@ -21,7 +21,7 @@ If you have a service named `website` in /etc/init.d and it exposes a PID file i
 ln -s /opt/website/shared/tmp/pids/unicorn.pid /var/run/website.pid
 ```
 
-Note that `/var/run/website/website.pid` will also work, so you can give write permissions on the website directory to a non-root user.
+Note that `/var/run/website/website.pid` will also work, so you can give write permissions on the `/var/run/website` directory to a non-root user.
 
 Your .inq file stays nice and clean:
 
