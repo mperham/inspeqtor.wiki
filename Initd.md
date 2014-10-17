@@ -13,10 +13,18 @@ check service apache2
 
 ## PID Files, slightly less easy
 
-If you have a service named `website` in /etc/init.d and it exposes a PID file in `/opt/website/shared/tmp/pids/unicorn.pid`, then you need to tell Inspeqtor where to find the PID file:
+Linux has a [file system layout standard](https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard) known as LSB.  It states that all runtime information for a service, including PID files, should go in /var/run.  Since Inspeqtor prefers convention over configuration, it only looks for PID files in /var/run.  If you have a PID file elsewhere and don't want to adopt the Linux standard, the workaround is straightforward: soft links.
+
+If you have a service named `website` in /etc/init.d and it exposes a PID file in `/opt/website/shared/tmp/pids/unicorn.pid`, just run this command:
 
 ```
-check service website with pidfile /opt/website/shared/tmp/pids/unicorn.pid
+ln -s /opt/website/shared/tmp/pids/unicorn.pid /var/run/website.pid
+```
+
+and your .inq file will be nice and clean:
+
+```
+check service website
   if memory:rss > 500m then alert
 ```
 
