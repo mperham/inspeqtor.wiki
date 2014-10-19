@@ -8,4 +8,4 @@ In your global `/etc/inspeqtor/inspeqtor.conf`, add the following `set`:
 set statsd_location localhost:8125
 ```
 
-That's it.  Done.  Metrics will be sent every cycle.
+That's it.  Metrics will be sent every cycle.
