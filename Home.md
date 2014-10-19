@@ -27,5 +27,6 @@ Features
 * [[Pro Channels]]
 * [[Pro Ownership]]
 * [[Pro Recurring Jobs]] (in progress)
+* [[Pro Statsd]] (in progress)
 * [[Pro Support]]
 * [How to Install](Pro-Installation)
