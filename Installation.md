@@ -10,7 +10,7 @@ sudo apt-get install inspeqtor
 ## CentOS 6.5 and 7
 
 ```
-curl http://bit.ly/InspeqtorRPM | sudo bash
+curl https://bit.ly/InspeqtorRPM | sudo bash
 sudo yum install inspeqtor
 ```
 
