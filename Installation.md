@@ -3,14 +3,14 @@
 (really any Debian system using Upstart)
 
 ```
-curl https://tinyurl.com/InspeqtorDEB | sudo bash
+curl https://bit.ly/InspeqtorDEB | sudo bash
 sudo apt-get install inspeqtor
 ```
 
 ## CentOS 6.5 and 7
 
 ```
-curl https://tinyurl.com/InspeqtorRPM | sudo bash
+curl http://bit.ly/InspeqtorRPM | sudo bash
 sudo yum install inspeqtor
 ```
 
