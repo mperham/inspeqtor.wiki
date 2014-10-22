@@ -23,7 +23,7 @@ You just need to give the job a name and the recurring time window in which it w
 
 ## Ownership
 
-Like services, jobs can have an owner.  Use `check jobs with owner <NAME>` if you want to alert someone specific.
+Like services, jobs can have an owner.  Use `check jobs with owner <NAME>` if you want to alert someone specific.  Use one INQ file per owner if you want different jobs to alert different owners.
 
 ## Notification
 
