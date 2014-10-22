@@ -38,9 +38,6 @@ Use `set $KEY $VALUE` to twiddle various knobs that Inspeqtor exposes.
 # a deploy will timeout after this many seconds
 set deploy_length 300
 
-# the number of seconds between scans
-set cycle_time 15
-
 # controls the log verbosity
 set log_level info
 ```
