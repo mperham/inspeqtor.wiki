@@ -2,7 +2,7 @@ Inspeqtor is not a unique snowflake, there are other packages that do similar th
 
 ## Monit
 
-Inspeqtor is heavily influenced by monit but is **designed for application engineers**.  I used Monit for the last 5 years to monitor server applications and it's the only thing that does what I want in an efficient, reliable package but has several shortcomings:
+Inspeqtor is influenced by monit but is **designed for application engineers**.  I used Monit for the last 5 years to monitor server applications and it's the only thing that does what I want in an efficient, reliable package but has several shortcomings:
 
 * Does not understand the concept of a "deploy" where things are changing so it sends a lot of email for normal changes, leading to alert fatigue
 * Running several operations in a row can arbitrarily fail: `monit: action failed -- Other action already in progress -- please try again later`
