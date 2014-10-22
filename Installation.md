@@ -46,4 +46,4 @@ Inspeqtor logs to syslog.  It's up to the operating system and init system to se
 Once installed, you'll now need to customize Inspeqtor:
 
 1. Update Inspeqtor's [/etc/inspeqtor/inspeqtor.conf](Global-Configuration) config file so it can send you alerts.
-2. Add [*.inq](INQ-Configuration) files in /etc/inspeqtor/conf.d to monitor your services and host.
+2. Add [*.inq](INQ-Configuration) files in /etc/inspeqtor/services.d to monitor your services.
