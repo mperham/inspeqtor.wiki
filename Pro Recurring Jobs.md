@@ -23,4 +23,9 @@ You just need to give the job a name and the recurring time window in which it w
 
 ## Notification
 
-To notify Inspeqtor Pro that a recurring job ran, run `inspeqtorctl job_done <name>` as the last step in the job.  This will reset the countdown timer for that job and prevent an alert.
+To notify Inspeqtor Pro that a recurring job ran, run `inspeqtorctl job_done <name>` as the last step in the job.  This will reset the countdown timer for that job and prevent an alert.  For example, in Ruby you can do this:
+
+```ruby
+output = `inspeqtorctl job_done daily-bank-transfer`
+raise "Unable to contact Inspeqtor: #{output}" if output.strip != "OK"
+```
