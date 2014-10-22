@@ -1,8 +1,8 @@
 ## Services
 
-Inspeqtor only understands services that are controlled by [[Upstart]], [[Systemd]], runit or launchctl (Mac OS X).  If you have init.d-based services, you're using the legacy sysvinit from decades ago.  Build more reliable applications by learning a modern init system!  Down with PID files!
+Inspeqtor can monitor services controlled by [[Upstart]], [[Systemd]], runit, traditional [init.d](Initd) or launchctl (Mac OS X).
 
-An .inq file in `/etc/inspeqtor/conf.d/$NAME.inq` corresponds to a service you want to monitor and the set of rules to be verified during each cycle.  The generic format:
+An .inq file in `/etc/inspeqtor/services.d/$NAME.inq` corresponds to a service you want to monitor and the set of rules to be verified during each cycle.  The generic format:
 
 ```
 check service $NAME
@@ -26,7 +26,7 @@ check service memcached
 
 ## Host
 
-Inspeqtor reserves `/etc/inspeqtor/conf.d/host.inq` for host-specific rules.  The syntax is almost identical as with services:
+Inspeqtor reserves `/etc/inspeqtor/host.inq` for host-specific rules.  The syntax is almost identical as with services:
 
 ```
 check host
