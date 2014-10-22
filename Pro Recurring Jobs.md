@@ -19,7 +19,11 @@ The generic format is:
 check job [with owner X]
   <name> happens every [N] [minute|minutes|hour|hours|day|days]
 ```
-You just need to give the job a name and the recurring time window in which it will occur.  Unlike service rules where you say `if foo > 10 then alert <NAME>`, alerting is implicit and you can't target an owner.  Use `check jobs with owner <NAME>` if you want to target alerts to someone else.
+You just need to give the job a name and the recurring time window in which it will occur.
+
+## Ownership
+
+Like services, jobs can have an owner.  Use `check jobs with owner <NAME>` if you want to alert someone specific.
 
 ## Notification
 
