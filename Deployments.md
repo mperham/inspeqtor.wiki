@@ -1,4 +1,4 @@
-Inspeqtor's main use case is monitoring the host machine and the critical processes on that host.  These critical processes can change frequently if, for example, you are a developer deploying functional changes to your application server.  In this case, change is normal, expected and "anything goes".  Inspeqtor is designed to ignore all rules monitoring during a deploy window and resume monitoring once a deploy is finished.
+Inspeqtor's main use case is monitoring the host machine and the critical services on that host.  These critical services can change frequently if, for example, you are a developer deploying functional changes to your application server.  In this case, change is normal, expected and "anything goes".  Inspeqtor is designed to ignore all rules monitoring during a deploy window and resume monitoring once a deploy is finished.
 
 ## Triggering a Deploy
 
