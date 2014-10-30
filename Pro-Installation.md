@@ -13,8 +13,8 @@ export PROSOURCE="REPLACE THIS LINE WITH VALUE IN YOUR WELCOME EMAIL"
 
 echo "deb $PROSOURCE/inspeqtor-pro/apt ubuntu $(lsb_release -cs)" | tee /etc/apt/sources.list.d/inspeqtor-pro.list
 wget -O /etc/apt/trusted.gpg.d/contribsys.gpg https://dl.contribsys.com/pubring.gpg
-apt-get install -y apt-transport-https
 apt-get update
+apt-get install -y apt-transport-https
 apt-get install inspeqtor-pro
 # Place the license file in /etc/inspeqtor/license.bin
 # Restart inspeqtor to run the new Pro binary
