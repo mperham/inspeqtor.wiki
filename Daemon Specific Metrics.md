@@ -67,7 +67,7 @@ Inspeqtor can monitor most of the metrics output by `redis-cli info`, e.g.:
 Determining the threshold for each metric is up to you, there's no "right" value for everyone.
 
 ```
-check service redis-6379 with hostname localhost, port 6379
+check service redis-6379 with hostname localhost, port 6379, password fuzzy
   if memory:rss > 1g then alert
   if redis:connected_clients > 1000 then alert
   if redis:instantaneous_ops_per_sec > 1000 then alert
