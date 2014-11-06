@@ -4,8 +4,9 @@ Inspeqtor is written in Go 1.3.  The following commands should get you passing t
 brew update
 brew install go
 export GOPATH=~
-git clone git://github.com/mperham/inspeqtor ~/src/inspeqtor
-cd ~/src/inspeqtor
+mkdir -p ~/src/github.com/mperham/inspeqtor
+git clone git://github.com/mperham/inspeqtor ~/src/github.com/mperham/inspector
+cd ~/src/github.com/mperham/inspeqtor
 make prepare
 make
 
