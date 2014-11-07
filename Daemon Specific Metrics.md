@@ -101,7 +101,7 @@ Note this configuration says the status page can be found at `http://localhost:8
 
 # PostgreSQL
 
-Inspeqtor can monitor a few custom Postgresql metrics.  Note that unlike MySQL, PostgreSQL does not have any "global" metrics so these metrics are calculated by Inspeqtor via custom SQL:
+Inspeqtor can monitor a few custom Postgresql (**9.2+**) metrics.  Note that unlike MySQL, PostgreSQL does not have any "global" metrics so these metrics are calculated by Inspeqtor via custom SQL:
 
 - **numbackends** `select sum(numbackends) from pg_stats_database` This corresponds to the total number of connections to your Postgresql instance.
 - **rollbacks** `select sum(xact_rollback) from pg_stats_database` The count of transaction rollbacks
