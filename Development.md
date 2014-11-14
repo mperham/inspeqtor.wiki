@@ -29,3 +29,14 @@ Here's a checklist for submitting any non-trivial pull request:
 ## Dependencies
 
 I make every effort to avoid dependencies.  If you want to submit a pull request which would introduce a 3rd party dependency, I'd suggest you open an issue so we can discuss it first.
+
+## Building Binaries
+
+In order to build a cross compiled binary on OS X you need to have a linux/amd64 specific go compiler built. The following steps assume you installed go via Homebrew. If you installed it from source then substitute your install path instead.
+
+```bash
+cd /usr/local/opt/go/libexec/src
+GOOS=linux GOARCH=amd64 CGO_ENABLED=0 ./make.bash --no-clean
+```
+
+Once the cross compiler has been built you can use `make build` to output the inspeqtor binary. You may want to remove `test` as a `build` prerequisite if `make build` refuses to run.
