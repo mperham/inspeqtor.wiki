@@ -19,7 +19,7 @@ Inspeqtor requires a 64-bit install of Linux 3.0+ (CentOS 6.5's pre-3.0 kernel i
 Inspeqtor runs as `root:adm`.  Add your user to the `adm` group and you won't need to use sudo to communicate with Inspeqtor:
 
 ```
-sudo usermod -a -G adm `whoami`
+sudo usermod -a -G adm $USER
 ```
 
 ## Control
