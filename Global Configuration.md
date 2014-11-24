@@ -28,7 +28,14 @@ send alerts via email with
   username bubba, password "correct horse battery staple", smtp_server smtp.example.com, to_email accounting@example.com
 ```
 
-Your SMTP server must accept TLS connections on port 587.
+If you use authentication, your SMTP server must accept TLS connections on port 587.
+
+You can also use plain SMTP on port 25 without authentication:
+
+```
+send alerts via email with 
+  smtp_server localhost, to_email accounting@example.com
+```
 
 ## Miscellaneous
 
