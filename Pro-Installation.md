@@ -23,9 +23,37 @@ initctl restart inspeqtor
 
 NB: The Inspeqtor Pro DEB packages are not distro-specific.  If you are running Debian with Upstart, you can install Inspeqtor Pro by pretending to be `ubuntu trusty` in the deb line.
 
-# Redhat / Fedora / CentOS
+# CentOS 6 with Upstart
 
-RPM support is not ready yet.  Coming soon.  Open an issue and yell at me.
+Create `/etc/yum.repos.d/inspeqtor-pro.repo` with this content.  **Replace $PROSOURCE with the URL in your welcome email.**
+
+```
+[inspeqtor-pro]
+name=inspeqtor-pro
+baseurl=$PROSOURCE/inspeqtor-pro/yum/el/6/$basearch
+repo_gpgcheck=0
+gpgcheck=1
+enabled=1
+gpgkey=https://dl.contribsys.com/gpg.key
+sslverify=1
+sslcacert=/etc/pki/tls/certs/ca-bundle.crt
+```
+
+# CentOS 7 with Systemd
+
+Create `/etc/yum.repos.d/inspeqtor-pro.repo` with this content.  **Replace $PROSOURCE with the URL in your welcome email.**
+
+```
+[inspeqtor-pro]
+name=inspeqtor-pro
+baseurl=$PROSOURCE/inspeqtor-pro/yum/el/7/$basearch
+repo_gpgcheck=0
+gpgcheck=1
+enabled=1
+gpgkey=https://dl.contribsys.com/gpg.key
+sslverify=1
+sslcacert=/etc/pki/tls/certs/ca-bundle.crt
+```
 
 # Phone Home
 
