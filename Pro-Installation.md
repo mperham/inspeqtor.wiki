@@ -29,7 +29,7 @@ Create `/etc/yum.repos.d/inspeqtor-pro.repo` with this content.  **Replace $PROS
 
 ```
 [inspeqtor-pro]
-name=inspeqtor-pro
+name=Contributed Systems Inspeqtor Pro repo
 baseurl=$PROSOURCE/inspeqtor-pro/yum/el/6/$basearch
 repo_gpgcheck=0
 gpgcheck=1
@@ -51,7 +51,7 @@ Create `/etc/yum.repos.d/inspeqtor-pro.repo` with this content.  **Replace $PROS
 
 ```
 [inspeqtor-pro]
-name=inspeqtor-pro
+name=Contributed Systems Inspeqtor Pro repo
 baseurl=$PROSOURCE/inspeqtor-pro/yum/el/7/$basearch
 repo_gpgcheck=0
 gpgcheck=1
