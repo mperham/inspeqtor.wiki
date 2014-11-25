@@ -36,12 +36,13 @@ The first and the last entries are real filesystems so Inspeqtor would have two 
 ### Per-process
 
 * memory:rss
+* memory:total_rss
 * cpu:user
 * cpu:system
 * cpu:total_user
 * cpu:total_system
 
-The total_* metrics include CPU usage by all children.  This is useful for forking servers like Apache or Unicorn where you want to check child CPU usage, not that of the parent coordinator process.
+The total_* metrics include all child processes.  This is useful for forking servers like Apache or Unicorn where the parent coordinator process doesn't do much and you want to monitor the child processes for memory leaks/bloat or unexpected CPU spikes.
 
 Have ideas for other metrics to track?  Open an issue with your use case.
 
