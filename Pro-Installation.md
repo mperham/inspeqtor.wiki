@@ -39,6 +39,12 @@ sslverify=1
 sslcacert=/etc/pki/tls/certs/ca-bundle.crt
 ```
 
+Now run:
+
+```
+yum install inspeqtor-pro
+```
+
 # CentOS 7 with Systemd
 
 Create `/etc/yum.repos.d/inspeqtor-pro.repo` with this content.  **Replace $PROSOURCE with the URL in your welcome email.**
@@ -53,6 +59,11 @@ enabled=1
 gpgkey=https://dl.contribsys.com/gpg.key
 sslverify=1
 sslcacert=/etc/pki/tls/certs/ca-bundle.crt
+```
+Now run:
+
+```
+yum install inspeqtor-pro
 ```
 
 # Phone Home
