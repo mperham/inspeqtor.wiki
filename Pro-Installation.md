@@ -1,6 +1,9 @@
-Follow the directions below for your platform to install Inspeqtor Pro.  **Inspeqtor and Inspeqtor Pro only support 64-bit servers.**
+Follow the directions below for your platform to install Inspeqtor Pro.  
 
-**Inspeqtor Pro will not start without the license file you receive in email.**
+**Please note**
+
+* Inspeqtor and Inspeqtor Pro only support 64-bit servers.
+* Inspeqtor Pro will not start without the license file you receive in email. 
 
 # Ubuntu 12.04 / 14.04 LTS / Debian
 
