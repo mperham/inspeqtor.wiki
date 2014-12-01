@@ -1,6 +1,6 @@
 Follow the directions below for your platform to install Inspeqtor Pro.  
 
-**Please note**
+**Please note:**
 
 * Inspeqtor and Inspeqtor Pro only support 64-bit servers.
 * Inspeqtor Pro will not start without the license file you receive in email. 
