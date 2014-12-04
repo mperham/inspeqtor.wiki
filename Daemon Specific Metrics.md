@@ -6,7 +6,7 @@ Inspeqtor supports monitoring metrics for popular bits of application infrastruc
 - [mysql](#mysql)
 - [redis](#redis)
 - [nginx](#nginx)
-- [postgresql](#postgresql) (coming in 0.7!)
+- [postgresql](#postgresql)
 
 My policy is not to expose every single metric possible but to pick the most relevant, useful **global** metrics someone might want to monitor.
 
