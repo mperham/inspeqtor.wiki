@@ -113,7 +113,7 @@ Inspeqtor can monitor a few custom Postgresql (**9.2+**) metrics.  Note that unl
 Determining the threshold for each rule is up to you, there's no "right" value for everyone.
 
 ```
-check service postgresql with username root, hostname localhost, port 5432
+check service postgresql with username root, database app_production, hostname localhost, port 5432
   if memory:rss > 100m then alert
   if postgresql:blk_hit_rate < 95% then alert
   if postgresql:total_size > 10g then alert
