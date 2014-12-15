@@ -11,7 +11,7 @@ sudo apt-get install inspeqtor
 
 ```
 curl -L https://bit.ly/InspeqtorRPM | sudo bash
-sudo yum install inspeqtor
+sudo yum install -y nc inspeqtor
 ```
 
 Inspeqtor requires a 64-bit install of Linux 3.0+ (CentOS 6.5's pre-3.0 kernel is supported as a special case).  I test Inspeqtor on CentOS 6.5, CentOS 7 and Ubuntu 14.04 LTS servers.  Inspeqtor binaries are available via [packagecloud.io](https://packagecloud.io/contribsys/inspeqtor).  Many thanks to them for running a great, free service for Open Source projects!
