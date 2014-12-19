@@ -1,15 +1,26 @@
-Inspeqtor is written in Go 1.3.  The following commands should get you passing tests:
+Inspeqtor is written in Go 1.4.  The following commands should get you passing tests:
+
+## Install Go 
 
 ```
 brew update
 brew install go
 export GOPATH=~
-mkdir -p ~/src/github.com/mperham/inspeqtor
-git clone git://github.com/mperham/inspeqtor ~/src/github.com/mperham/inspector
-cd ~/src/github.com/mperham/inspeqtor
+```
+
+## Checkout and Build
+
+```
+mkdir -p ~/src/github.com/mperham
+cd ~/src/github.com/mperham
+git clone git://github.com/mperham/inspeqtor
 make prepare
 make
+```
 
+If all goes well, you should see this:
+
+```
 ok  	inspeqtor	0.029s
 ok  	inspeqtor/conf/global	0.012s
 ok  	inspeqtor/conf/inq	0.009s
