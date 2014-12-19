@@ -16,6 +16,7 @@ Read more about various topics:
 * [[Deployments]]
 * [[Commands]]
 * [[Design]]
+* [[Development]]
 * Why not [X](Other-Solutions)?
 
 ## Inspeqtor Pro
