@@ -2,14 +2,9 @@
 
 Inspeqtor can monitor services controlled by [[Upstart]], [[Systemd]], runit, traditional [init.d](Initd) or launchctl (Mac OS X).
 
-An .inq file in `/etc/inspeqtor/services.d/$NAME.inq` corresponds to a service you want to monitor and the set of rules to be verified during each cycle.  To be notified when the service is restarted (and its process ID changes), use:
+An .inq file in `/etc/inspeqtor/services.d/$NAME.inq` corresponds to a service you want to monitor and the set of rules to be verified during each cycle.  Note that Inspeqtor will **always** alert if a service's process disappears or changes PID.
 
-```
-check service $NAME
-  if changed pid then alert
-```
-
-You can also add rules using this generic format:
+You can add rules using this generic format:
 
 ```
 check service $NAME
