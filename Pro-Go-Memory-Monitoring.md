@@ -20,6 +20,8 @@ go func() {
 }()
 ```
 
+You should now be able to hit [[http://localhost:4001/debug/vars]] and see a blob of JSON.
+
 Now configure Inspeqtor's .inq file to fetch and expose this data:
 
 ```
