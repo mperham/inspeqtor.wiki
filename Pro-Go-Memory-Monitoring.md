@@ -30,4 +30,4 @@ check service etcd with port 4001
 
 `with port 4001` tells Inspeqtor which port to fetch the expvar data.  `expose memstats` tells Inspeqtor Pro to enable the Web UI to visualize the memstats within the expvar data.  Notice you can also write typical Inspeqtor rules against a few of the memstats metrics.
 
-You can find Inspeqtor Pro's Web UI on [[http://localhost:4677/memory/]].
+You can find Inspeqtor Pro's Web UI on [[http://localhost:4677/memory/]].  4677 is INSP on an old telephone handset.
