@@ -28,6 +28,16 @@ check service etcd with port 4001
   if memstats:Alloc > 1m for 2 cycles then alert
 ```
 
-`with port 4001` tells Inspeqtor which port to fetch the expvar data.  `expose memstats` tells Inspeqtor Pro to enable the Web UI to visualize the memstats within the expvar data.  Notice you can also write typical Inspeqtor rules against a few of the memstats metrics.
+`with port 4001` tells Inspeqtor which port to fetch the expvar data.  `expose memstats` tells Inspeqtor Pro to enable the Web UI to visualize the memstats within the expvar data.  Notice you can also write typical Inspeqtor rules against the memstats metrics.
 
 You can find Inspeqtor Pro's Web UI on [[http://localhost:4677/memory/]].  4677 is INSP on an old telephone handset.
+
+## `memstats` Metrics
+
+Inspeqtor tracks five memstats metrics; you can write rules as normal against them:
+
+- Alloc - current amount of allocated memory (gauge)
+- TotalAlloc - total amount of allocated memory for all time (counter)
+- HeapAlloc - current heap size (gauge)
+- NumGC - total number of garbage collections (counter)
+- PauseTotalNs - total GC pause (counter)
