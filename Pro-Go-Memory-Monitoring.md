@@ -49,6 +49,6 @@ Example:
 ```
 check service etcd with port 4001
   # ensure we aren't garbage collecting really frequently
-  if memstats:NumGC > 10/sec then alert
+  if memstats:NumGC > 1/sec then alert
   if memstat:Alloc > 100m then alert
 ```
