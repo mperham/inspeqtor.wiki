@@ -4,7 +4,7 @@ The Go language makes it really easy to expose runtime metrics for Go's memory u
 
 ## Enable Monitoring
 
-Your Go daemon must enable [expvar](http://www.mikeperham.com/2014/12/17/expvar-metrics-for-golang/):
+This feature does require code changes within your Go daemon.  Your daemon must expose its [expvar](http://www.mikeperham.com/2014/12/17/expvar-metrics-for-golang/) data:
 
 1. `import _ "expvar"`
 2. Start an HTTP server to make the data available on a port:
