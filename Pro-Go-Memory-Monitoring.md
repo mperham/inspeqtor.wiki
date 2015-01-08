@@ -2,3 +2,32 @@ The Go language makes it really easy to expose runtime metrics for Go's memory u
 
 ![memory monitoring](https://cloud.githubusercontent.com/assets/2911/5670572/fde0b112-9735-11e4-8161-6df283d090bc.png)
 
+## Enable Monitoring
+
+Your Go daemon must enable [expvars](http://www.mikeperham.com/2014/12/17/expvar-metrics-for-golang/):
+
+1. `import _ "expvar"`
+2. Start an HTTP server to make the data available on a port:
+
+```go
+sock, err := net.Listen("tcp", "localhost:4001")
+if err != nil {
+  return err
+}
+go func() {
+  fmt.Println("HTTP now available at port 4001")
+  http.Serve(sock, nil)
+}()
+```
+
+Now configure Inspeqtor's .inq file to fetch and expose this data:
+
+```
+check service etcd with port 4001
+  expose memstats
+  if memstats:Alloc > 1m for 2 cycles then alert
+```
+
+`with port 4001` tells Inspeqtor which port to fetch the expvar data.  `expose memstats` tells Inspeqtor Pro to enable the Web UI to visualize the memstats within the expvar data.  Notice you can also write typical Inspeqtor rules against a few of the memstats metrics.
+
+You can find Inspeqtor Pro's Web UI on [[http://localhost:4677/memory/]].
