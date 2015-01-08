@@ -43,3 +43,12 @@ Inspeqtor tracks five memstats metrics; you can write rules as normal against th
 - HeapAlloc - current heap size (gauge)
 - NumGC - total number of garbage collections (counter)
 - PauseTotalNs - total GC pause (counter)
+
+Example:
+
+```
+check service etcd with port 4001
+  # ensure we aren't garbage collecting really frequently
+  if memstats:NumGC > 10/sec then alert
+  if memstat:Alloc > 100m then alert
+```
