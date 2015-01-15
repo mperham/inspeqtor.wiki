@@ -103,10 +103,10 @@ Note this configuration says the status page can be found at `http://localhost:8
 
 Inspeqtor can monitor a few custom Postgresql (**9.2+**) metrics.  Note that unlike MySQL, PostgreSQL does not have any "global" metrics so these metrics are calculated by Inspeqtor via custom SQL:
 
-- **numbackends** `select sum(numbackends) from pg_stats_database` This corresponds to the total number of connections to your Postgresql instance.
-- **rollbacks** `select sum(xact_rollback) from pg_stats_database` The count of transaction rollbacks
-- **deadlocks** `select sum(deadlocks) from pg_stats_database` The count of deadlocks
-- **blk_hit_rate** `select sum(blks_hit) / (sum(blks_read) + sum(blks_hit)) from pg_stats_database` Your overall block hit ratio, tells you if Postgresql needs more memory for cache
+- **numbackends** `select sum(numbackends) from pg_stat_database` This corresponds to the total number of connections to your Postgresql instance.
+- **rollbacks** `select sum(xact_rollback) from pg_stat_database` The count of transaction rollbacks
+- **deadlocks** `select sum(deadlocks) from pg_stat_database` The count of deadlocks
+- **blk_hit_rate** `select sum(blks_hit) / (sum(blks_read) + sum(blks_hit)) from pg_stat_database` Your overall block hit ratio, tells you if Postgresql needs more memory for cache
 - **total_size** `select sum(pg_total_relation_size(pg_class.oid)) FROM pg_class LEFT JOIN pg_namespace N ON (N.oid = pg_class.relnamespace)	WHERE nspname NOT IN ('pg_catalog', 'information_schema') AND nspname !~ '^pg_toast' AND relkind IN ('r')` Total size of all Postgresql data
 - **seq_scans** `select sum(seq_scan) from pg_stat_user_tables` The count of full table scans, indicating possible slow queries which require optimization
 
