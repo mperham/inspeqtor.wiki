@@ -15,3 +15,7 @@ inspeqtorctl finish deploy
 ```
 
 By default, the deploy silence will time out after 5 minutes if you don't send the finish command.  You can adjust this timeout length with `set deploy_length <seconds>` in inspeqtor.conf.
+
+## Capistrano
+
+If you are using Ruby's capistrano gem, you can use the [capistrano-inspeqtor](https://github.com/seuros/capistrano-inspeqtor) gem to hook into your deploys.
