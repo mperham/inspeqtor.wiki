@@ -1,4 +1,4 @@
-Systemd is the init system that all major Linux distributions will be using in the future.  I personally believe that systemd is overengineered but like it or not, it's a good idea to learn systemd if only because it will be available everywhere.
+Systemd is the init system that all major Linux distributions will be using in the future.
 
 # Overview
 
