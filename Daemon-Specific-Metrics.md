@@ -12,7 +12,7 @@ My policy is not to expose every single metric possible but to pick the most rel
 
 Note that metrics are case-sensitive and Inspeqtor does not change the metric name in any way from how the daemon outputs it except to turn any spaces to underscore (e.g. nginx's 'Active connections' -> 'Active_connections').
 
-Want support for another daemon?  Open an issue and tell me what you want to monitor.  I'd **love** to support apache, postgresql, mongodb, varnish, haproxy, etc.
+Want support for another daemon?  Open an issue and tell me what you want to monitor.  I'd **love** to support apache, mongodb, varnish, haproxy, etc.
 
 Use `with` parameters so Inspeqtor knows how to connect to the daemon correctly; the examples below show the available parameters and their default values.
 
