@@ -2,20 +2,14 @@ Follow the directions below for your platform to install Inspeqtor Pro.
 
 **Please note:**
 
-* Inspeqtor and Inspeqtor Pro only support 64-bit servers.
-* Inspeqtor Pro will not start without the license file you receive in email. 
+* These binaries only support Linux 64-bit servers.
+* Inspeqtor Pro requires a license to use in production. 
 
 # Ubuntu 12.04 / 14.04 LTS / Debian
 
-Run these commands so you can install Inspeqtor Pro DEBs.  Be sure to replace PROSOURCE with the value in your welcome email.
+Run these commands so you can install Inspeqtor Pro DEBs.
 
 ```
-sudo su # become root
-
-export PROSOURCE="REPLACE THIS LINE WITH VALUE IN YOUR WELCOME EMAIL"
-
-echo "deb [arch=amd64] $PROSOURCE/inspeqtor-pro/apt ubuntu $(lsb_release -cs)" | tee /etc/apt/sources.list.d/inspeqtor-pro.list
-wget -O /etc/apt/trusted.gpg.d/contribsys.gpg https://dl.contribsys.com/pubring.gpg
 apt-get update
 apt-get install -y --force-yes apt-transport-https
 apt-get install inspeqtor-pro
