@@ -5,78 +5,20 @@ Follow the directions below for your platform to install Inspeqtor Pro.
 * These binaries only support Linux 64-bit servers.
 * Inspeqtor Pro requires a license to use in production. 
 
-# Ubuntu 12.04 / 14.04 LTS / Debian
+## Ubuntu 12.04 and 14.04
 
-Run these commands so you can install Inspeqtor Pro DEBs.
-
-```
-apt-get update
-apt-get install -y --force-yes apt-transport-https
-apt-get install inspeqtor-pro
-# Place the license file in /etc/inspeqtor/license.bin
-# Restart inspeqtor to run the new Pro binary
-initctl restart inspeqtor
-```
-
-NB: The Inspeqtor Pro DEB packages are not distro-specific.  If you are running Debian with Upstart, you can install Inspeqtor Pro by pretending to be `ubuntu trusty` in the deb line.
-
-# CentOS 6 with Upstart
-
-Create `/etc/yum.repos.d/inspeqtor-pro.repo` with this content.  **Replace $PROSOURCE with the URL in your welcome email.**
+(really any Debian system using Upstart)
 
 ```
-[inspeqtor-pro]
-name=Contributed Systems Inspeqtor Pro repo
-baseurl=$PROSOURCE/inspeqtor-pro/yum/el/6/$basearch
-repo_gpgcheck=0
-gpgcheck=1
-enabled=1
-gpgkey=https://dl.contribsys.com/gpg.key
-sslverify=1
-sslcacert=/etc/pki/tls/certs/ca-bundle.crt
+curl -L https://bit.ly/InspeqtorProDEB | sudo bash
+sudo apt-get install inspeqtor-pro
 ```
 
-Now run:
+## CentOS 6.5 and 7
 
 ```
-yum install inspeqtor-pro
+curl -L https://bit.ly/InspeqtorProRPM | sudo bash
+sudo yum install -y nc inspeqtor-pro
 ```
 
-# CentOS 7 with Systemd
-
-Create `/etc/yum.repos.d/inspeqtor-pro.repo` with this content.  **Replace $PROSOURCE with the URL in your welcome email.**
-
-```
-[inspeqtor-pro]
-name=Contributed Systems Inspeqtor Pro repo
-baseurl=$PROSOURCE/inspeqtor-pro/yum/el/7/$basearch
-repo_gpgcheck=0
-gpgcheck=1
-enabled=1
-gpgkey=https://dl.contribsys.com/gpg.key
-sslverify=1
-sslcacert=/etc/pki/tls/certs/ca-bundle.crt
-```
-Now run:
-
-```
-yum install inspeqtor-pro
-```
-
-# Phone Home
-
-Inspeqtor Pro pings my server once per day to give me a rough idea of host count in use.  If you don't want this behavior, you can purchase the unlimited use license option as machines running with an unlimited use license do not phone home.
-
-# Uninstall
-
-Bummer, send me an email with feedback if there's something I can do to improve Inspeqtor Pro: [mike&#64;contribsys.com](mailto:mike@contribsys.com).
-
-```
-# fedora/redhat/centos
-yum remove inspeqtor-pro
-rm -f /etc/yum.repos.d/inspeqtor-pro.repo
-
-# debian/ubuntu
-apt-get remove inspeqtor-pro
-rm -f /etc/apt/sources.list.d/inspeqtor-pro.list
-```
+Inspeqtor Pro requires a 64-bit install of Linux 3.0+ (CentOS 6.5's pre-3.0 kernel is supported as a special case).  I test on CentOS 7 and Ubuntu 14.04 LTS servers.  Inspeqtor Pro binaries are available via [packagecloud.io](https://packagecloud.io/contribsys/inspeqtor).  Many thanks to them for running a great, free service for Open Source projects!
