@@ -41,6 +41,8 @@ Here's a checklist for submitting any non-trivial pull request:
 
 Some aspects/features of Inspeqtor might be considered Pro-only features and understandably there will be some tension between what is free and what is commercial.  You are welcome to help with development of Pro-only features or bug fixes, with the understanding that those features do require purchase and all rights to your work must be granted to Contributed Systems LLC.  [Inspeqtor Pro](https://github.com/mperham/inspeqtor-pro) has an open source development process, allowing customers to scratch their own itch, but it is not **free** software.
 
+My rule of thumb is that Inspeqtor is for individuals and hobbyists, Inspeqtor Pro is targeted towards businesses with teams of engineers.  If a feature is more relevant to teams, it would be pushed into Pro.
+
 ## Dependencies
 
 I make every effort to avoid dependencies.  If you want to submit a pull request which would introduce a 3rd party dependency, I'd suggest you open an issue so we can discuss it first.
