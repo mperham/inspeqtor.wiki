@@ -5,6 +5,8 @@ Follow the directions below for your platform to install Inspeqtor Pro.
 * These binaries only support Linux 64-bit servers.
 * Inspeqtor Pro requires a license to use in production. 
 
+Place the license.bin file you receive in your email at `/etc/inspeqtor/license.bin`.
+
 ## Ubuntu 12.04 and 14.04
 
 (really any Debian system using Upstart)
