@@ -24,7 +24,7 @@ check service memcached
 * OP must be > or <.
 * THRESHOLD is a raw number, percent or suffixed with k, m, g, t, or p
 * COUNT means the rule won't trigger actions unless it fails multiple cycles in a row
-* ACTIONS tell Inspeqtor what to do once the rule fails.  There are only two available actions: `alert` or `restart`
+* ACTIONS tell Inspeqtor what to do once the rule fails.  There are three available actions: `alert`, `restart` or `reload`.
 
 ## Host
 
