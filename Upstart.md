@@ -39,7 +39,7 @@ end script
 
 ## puma
 
-[How to use `reload` to do phased restarts in puma with Inspeqtor](https://github.com/mperham/inspeqtor/issues/99).
+[How to use `reload` with Upstart to do phased restarts in puma](https://github.com/mperham/inspeqtor/issues/99).
 
 ## More?
 
