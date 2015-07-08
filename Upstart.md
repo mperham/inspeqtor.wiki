@@ -37,6 +37,10 @@ EOT
 end script
 ```
 
+## puma
+
+[How to use `reload` to do phased restarts in puma with Inspeqtor](https://github.com/mperham/inspeqtor/issues/99).
+
 ## More?
 
 The [Upstart Cookbook](http://upstart.ubuntu.com/cookbook/) is the canonical source of documentation on Upstart.  Take a look at the .conf files in /etc/init for other examples.
