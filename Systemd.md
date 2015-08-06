@@ -37,3 +37,7 @@ See your own system's `/usr/lib/systemd/system` directory for more examples.  I 
 
 [[http://0pointer.de/public/systemd-man/systemd.service.html]]
 [[http://0pointer.de/public/systemd-man/systemd.exec.html]]
+
+# Forking Services
+
+Services that fork (such as Nginx) need to include the `PIDFile=` option in their system unit file in order for Inspeqtor to monitor them.  If this option is omitted then Systemd won't be able to detect the process id and Inspeqtor will be unable to determine an accurate status.
