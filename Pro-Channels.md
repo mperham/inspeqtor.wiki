@@ -104,7 +104,7 @@ check service memcached with owner ops_flow
   if memory:rss > 100m then alert ops_flow, restart
 ```
 
-Or even make all alerts go to HipChat by default:
+Or even make all alerts go to Flowdock by default:
 
 ```
 send alerts
