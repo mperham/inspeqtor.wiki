@@ -14,6 +14,7 @@ export GOPATH=~
 mkdir -p ~/src/github.com/mperham
 cd ~/src/github.com/mperham
 git clone git://github.com/mperham/inspeqtor
+cd inspeqtor
 make prepare
 make
 ```
