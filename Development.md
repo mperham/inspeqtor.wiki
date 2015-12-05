@@ -1,4 +1,4 @@
-Inspeqtor is written in Go 1.4.  The following commands should get you passing tests:
+Inspeqtor is written in Go 1.5.  The following commands should get you passing tests:
 
 ## Install Go 
 
