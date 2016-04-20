@@ -9,12 +9,12 @@ In Inspeqtor you send alerts via a "channel", e.g. `send alerts via <channel>`. 
 
 Configure Inspeqtor Pro to send some or all alerts to your org's [Slack](http://slack.com/) chat room:
 
-1. Create a new `Incoming Webhook` integration on your Integrations page: `https://$TEAMNAME.slack.com/services/new`.  Note the token for the created integration.
+1. Create a new `Incoming Webhook` integration on your Integrations page: `https://$TEAMNAME.slack.com/services/new`.  Note the URL for the created integration.
 2. Add an entry to your `/etc/inspeqtor/inspeqtor.conf` for the integration:
 
 ```
 send alerts to slack_room
-  via slack with team $TEAMNAME, token $TOKEN, icon_emoji ghost
+  via slack with url $URL, icon_emoji ghost
 ```
 
 and then make it the owner or send specific alerts to it:
@@ -28,7 +28,7 @@ Or even make all alerts go to Slack by default:
 
 ```
 send alerts
-  via slack with team $TEAMNAME, token $TOKEN
+  via slack with url $URL, icon_emoji ghost
 ```
 
 # Campfire
