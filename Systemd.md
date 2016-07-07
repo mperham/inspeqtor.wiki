@@ -24,7 +24,7 @@ systemctl disable foo
 
 # Details
 
-Systemd manages **units**; one type of unit is a service which is what we care about.  User-custom unit files go in `/etc/systemd/system`.  When you _enable_ a service, systemd will create a symlink in `/etc/systemd/system/multi-user.target.wants`.  This is a way of saying "when the machine boots normally, start my service".  Everything in this multi-user.target.wants directory is started on normal bootup.
+Systemd manages **units**; one type of unit is a service which is what we care about.  User-custom unit files go in `/usr/lib/systemd/system`.  When you _enable_ a service, systemd will create a symlink in `/etc/systemd/system/multi-user.target.wants`.  This is a way of saying "when the machine boots normally, start my service".  Everything in this multi-user.target.wants directory is started on normal bootup.
 
 # Simple Example
 
