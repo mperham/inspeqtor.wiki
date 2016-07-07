@@ -35,8 +35,8 @@ Inspeqtor's service unit file in [`/usr/lib/systemd/system/inspeqtor.service`](h
 
 See your own system's `/usr/lib/systemd/system` directory for more examples.  I found the following two systemd man pages to be **incredibly** helpful:
 
-[[http://0pointer.de/public/systemd-man/systemd.service.html]]
-[[http://0pointer.de/public/systemd-man/systemd.exec.html]]
+- [[http://0pointer.de/public/systemd-man/systemd.service.html]]
+- [[http://0pointer.de/public/systemd-man/systemd.exec.html]]
 
 # Forking Services
 
