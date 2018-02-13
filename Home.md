@@ -21,7 +21,7 @@ Read more about various topics:
 
 ## Inspeqtor Pro
 
-Inspeqtor Pro is a commercial upgrade to Inspeqtor which has more features, dedicated support and a non-GPL license.
+Inspeqtor Pro is an upgrade to Inspeqtor which has more features.
 
 Features
 
