@@ -25,3 +25,4 @@ Features
 * [[Ownership]] - create teams which own pieces of infrastructure
 * [[Recurring Jobs]] - monitor cron jobs
 * [[Statsd]] - send collected metrics to Statsd
+* [[Go Memory Monitoring]] - monitor memory usage in Go daemons
