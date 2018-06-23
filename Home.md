@@ -19,15 +19,9 @@ Read more about various topics:
 * [[Development]]
 * Why not [X](Other-Solutions)?
 
-## Inspeqtor Pro
-
-Inspeqtor Pro is an upgrade to Inspeqtor which has more features.
-
 Features
 
-* [[Pro Channels]]
-* [[Pro Ownership]]
-* [[Pro Recurring Jobs]]
-* [[Pro Statsd]]
-* [[Pro Support]]
-* [How to Install](Pro-Installation)
+* [[Channels]] - pipe alerts to your chatroom
+* [[Ownership]] - create teams which own pieces of infrastructure
+* [[Recurring Jobs]] - monitor cron jobs
+* [[Statsd]] - send collected metrics to Statsd
