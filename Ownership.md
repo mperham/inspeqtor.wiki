@@ -1,4 +1,4 @@
-With Inspeqtor Pro, you can route alerts for different components to different teams or specific team members.
+You can route alerts for different components to different teams or specific team members.
 
 ## Global
 
