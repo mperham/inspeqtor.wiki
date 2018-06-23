@@ -1,4 +1,4 @@
-The Go language makes it really easy to expose runtime metrics for Go's memory usage and garbage collector.  Inspeqtor Pro can display graphs of this data for real-time monitoring in production!
+The Go language makes it really easy to expose runtime metrics for Go's memory usage and garbage collector.  Inspeqtor can display graphs of this data for real-time monitoring in production!
 
 ![memory monitoring](https://cloud.githubusercontent.com/assets/2911/5670572/fde0b112-9735-11e4-8161-6df283d090bc.png)
 
@@ -30,7 +30,7 @@ check service etcd with port 4001
   if memstats:Alloc > 1m for 2 cycles then alert
 ```
 
-`with port 4001` tells Inspeqtor which port to fetch the expvar data.  **Inspeqtor Pro must be running on the same machine as the daemon.**  `expose memstats` tells Inspeqtor Pro to enable the Web UI to visualize the memstats within the expvar data.  Notice you can also write typical Inspeqtor rules against the memstats metrics.
+`with port 4001` tells Inspeqtor which port to fetch the expvar data.  **Inspeqtor must be running on the same machine as the daemon.**  `expose memstats` tells Inspeqtor to enable the Web UI to visualize the memstats within the expvar data.  Notice you can also write typical Inspeqtor rules against the memstats metrics.
 
 You can find Inspeqtor Pro's Web UI on [[http://localhost:4677/memory/]].  4677 is INSP on an old telephone handset.
 
