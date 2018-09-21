@@ -1,20 +1,20 @@
 ## Ubuntu 14.04, 16.04, 18.04
 
-(really any Debian system)
+Download the appropriate .DEB for your system from [[https://github.com/mperham/inspeqtor/releases]].
 
 ```
-curl -L https://bit.ly/InspeqtorDEB | sudo bash
 sudo apt-get install inspeqtor
 ```
 
 ## CentOS 6.5 and 7
 
+Download the appropriate .RPM for your system from [[https://github.com/mperham/inspeqtor/releases]].
+
 ```
-curl -L https://bit.ly/InspeqtorRPM | sudo bash
 sudo yum install -y nc inspeqtor
 ```
 
-Inspeqtor requires a 64-bit install of Linux 3.0+.  Inspeqtor binaries are available via [packagecloud.io](https://packagecloud.io/contribsys/inspeqtor).  Many thanks to them for running a great, free service for Open Source projects!
+Inspeqtor requires a 64-bit install of Linux 3.0+.  Inspeqtor binaries are available via [the release page](https://github.com/mperham/inspeqtor/releases).
 
 Inspeqtor runs as `root:adm`.  Add your user to the `adm` group and you won't need to use sudo to communicate with Inspeqtor:
 
